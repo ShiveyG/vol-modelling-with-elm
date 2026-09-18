@@ -111,7 +111,9 @@ class DualKernelELM():
         k_array = np.arange(n_lags).reshape(-1, 1) # Lags [0, 1, ..., L-1]
         
         # Randomly sample decay parameters
-        lambdas = np.random.uniform(low=0.001, high=0.5, size=(1, n_nodes))
+        # lambdas = np.random.uniform(low=0.001, high=0.5, size=(1, n_nodes))
+        #set all values of lambdas to 0.1 for testing
+        lambdas = np.full((1, n_nodes), 0.1)
         
         # Exponential decay
         W = np.exp(-lambdas * k_array)
@@ -132,7 +134,7 @@ class DualKernelELM():
         # Activation function
         H1 = np.tanh(R1.dot(self.W1) + self.b1)
         H2 = np.tanh(R2.dot(self.W2) + self.b2)
-
+        
         H = np.column_stack([H1, H2])
 
         self.H_mean = H.mean(axis=0, keepdims=True)
@@ -159,3 +161,13 @@ class DualKernelELM():
         H = np.column_stack([H1, H2])
         
         return self.beta0 + H.dot(self.beta)
+
+class LargeKernelELM(nn.Module):
+    def __init__(self, X, y):
+        n_samples, n_lags = X.shape
+
+        self.W = np.random.randn(n_lags, n_samples)
+        self.b = np.random.randn(1, n_lags)
+
+        H = np.tanh(self.W.dot(X) + self.b)
+        
