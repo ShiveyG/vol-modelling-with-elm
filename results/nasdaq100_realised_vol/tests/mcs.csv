@@ -1,0 +1,1513 @@
+index,h,days,n,loss,model,rank,p_MCS_R,p_MCS_max
+nasdaq100,1,all days,4241,QLIKE,ELM split,5,0.1345,0.107
+nasdaq100,1,all days,4241,QLIKE,ELM rank 1,4,0.1345,0.107
+nasdaq100,1,all days,4241,QLIKE,ELM late combination,6,0.0735,0.05
+nasdaq100,1,all days,4241,QLIKE,GL direct,3,0.1345,0.375
+nasdaq100,1,all days,4241,QLIKE,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,1,all days,4241,QLIKE,GJR recalibrated,9,0.0,0.02
+nasdaq100,1,all days,4241,QLIKE,HAR,12,0.0,0.001
+nasdaq100,1,all days,4241,QLIKE,log-HAR,20,0.0,0.001
+nasdaq100,1,all days,4241,QLIKE,GL activity only,10,0.0,0.02
+nasdaq100,1,all days,4241,QLIKE,GL 4-factor,2,0.967,0.967
+nasdaq100,1,all days,4241,QLIKE,ARCH(1000),14,0.0,0.001
+nasdaq100,1,all days,4241,QLIKE,ARCH-TSPL,11,0.0,0.0135
+nasdaq100,1,all days,4241,QLIKE,QARCH,17,0.0215,0.02
+nasdaq100,1,all days,4241,QLIKE,ZHawkes,15,0.0,0.001
+nasdaq100,1,all days,4241,QLIKE,Quadratic rough Heston,16,0.0,0.001
+nasdaq100,1,all days,4241,QLIKE,Threshold EWMA Heston,18,0.0,0.001
+nasdaq100,1,all days,4241,QLIKE,LHAR,19,0.0,0.001
+nasdaq100,1,all days,4241,QLIKE,GJR-GARCH,8,0.0,0.02
+nasdaq100,1,all days,4241,QLIKE,EGARCH,13,0.0,0.011
+nasdaq100,1,all days,4241,QLIKE,APARCH,7,0.0,0.02
+nasdaq100,1,all days,4241,QLIKE,past 1-day vol (naive),21,0.0015,0.001
+nasdaq100,1,all days,4241,MSE-var,ELM split,2,0.513,0.7435
+nasdaq100,1,all days,4241,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,1,all days,4241,MSE-var,ELM late combination,6,0.4755,0.7435
+nasdaq100,1,all days,4241,MSE-var,GL direct,5,0.4755,0.7325
+nasdaq100,1,all days,4241,MSE-var,Fall only PDV-GL,3,0.4755,0.7435
+nasdaq100,1,all days,4241,MSE-var,GJR recalibrated,12,0.3435,0.624
+nasdaq100,1,all days,4241,MSE-var,HAR,17,0.173,0.176
+nasdaq100,1,all days,4241,MSE-var,log-HAR,21,0.059,0.019
+nasdaq100,1,all days,4241,MSE-var,GL activity only,16,0.173,0.276
+nasdaq100,1,all days,4241,MSE-var,GL 4-factor,4,0.4755,0.7435
+nasdaq100,1,all days,4241,MSE-var,ARCH(1000),18,0.1145,0.1465
+nasdaq100,1,all days,4241,MSE-var,ARCH-TSPL,14,0.173,0.2935
+nasdaq100,1,all days,4241,MSE-var,QARCH,7,0.2305,0.662
+nasdaq100,1,all days,4241,MSE-var,ZHawkes,10,0.2015,0.624
+nasdaq100,1,all days,4241,MSE-var,Quadratic rough Heston,15,0.4755,0.662
+nasdaq100,1,all days,4241,MSE-var,Threshold EWMA Heston,19,0.4755,0.598
+nasdaq100,1,all days,4241,MSE-var,LHAR,13,0.0895,0.276
+nasdaq100,1,all days,4241,MSE-var,GJR-GARCH,11,0.4755,0.662
+nasdaq100,1,all days,4241,MSE-var,EGARCH,8,0.173,0.662
+nasdaq100,1,all days,4241,MSE-var,APARCH,9,0.241,0.662
+nasdaq100,1,all days,4241,MSE-var,past 1-day vol (naive),20,0.0895,0.0485
+nasdaq100,1,all days,4241,MSE-vol,ELM split,1,1.0,1.0
+nasdaq100,1,all days,4241,MSE-vol,ELM rank 1,4,0.052,0.364
+nasdaq100,1,all days,4241,MSE-vol,ELM late combination,2,0.0645,0.455
+nasdaq100,1,all days,4241,MSE-vol,GL direct,6,0.1265,0.2515
+nasdaq100,1,all days,4241,MSE-vol,Fall only PDV-GL,3,0.1265,0.455
+nasdaq100,1,all days,4241,MSE-vol,GJR recalibrated,10,0.005,0.005
+nasdaq100,1,all days,4241,MSE-vol,HAR,16,0.0,0.0
+nasdaq100,1,all days,4241,MSE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,all days,4241,MSE-vol,GL activity only,12,0.001,0.005
+nasdaq100,1,all days,4241,MSE-vol,GL 4-factor,5,0.1265,0.364
+nasdaq100,1,all days,4241,MSE-vol,ARCH(1000),17,0.0,0.0
+nasdaq100,1,all days,4241,MSE-vol,ARCH-TSPL,14,0.0,0.0
+nasdaq100,1,all days,4241,MSE-vol,QARCH,9,0.0,0.005
+nasdaq100,1,all days,4241,MSE-vol,ZHawkes,15,0.0,0.0015
+nasdaq100,1,all days,4241,MSE-vol,Quadratic rough Heston,18,0.0,0.0
+nasdaq100,1,all days,4241,MSE-vol,Threshold EWMA Heston,19,0.0,0.0
+nasdaq100,1,all days,4241,MSE-vol,LHAR,13,0.0,0.0015
+nasdaq100,1,all days,4241,MSE-vol,GJR-GARCH,11,0.003,0.005
+nasdaq100,1,all days,4241,MSE-vol,EGARCH,7,0.052,0.0785
+nasdaq100,1,all days,4241,MSE-vol,APARCH,8,0.0115,0.014
+nasdaq100,1,all days,4241,MSE-vol,past 1-day vol (naive),20,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,ELM split,6,0.213,0.375
+nasdaq100,1,all days,4241,MAE-vol,ELM rank 1,10,0.002,0.0125
+nasdaq100,1,all days,4241,MAE-vol,ELM late combination,8,0.0285,0.0795
+nasdaq100,1,all days,4241,MAE-vol,GL direct,5,0.213,0.375
+nasdaq100,1,all days,4241,MAE-vol,Fall only PDV-GL,3,0.213,0.519
+nasdaq100,1,all days,4241,MAE-vol,GJR recalibrated,11,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,HAR,17,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,GL activity only,13,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,GL 4-factor,4,0.213,0.375
+nasdaq100,1,all days,4241,MAE-vol,ARCH(1000),16,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,ARCH-TSPL,15,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,QARCH,7,0.213,0.311
+nasdaq100,1,all days,4241,MAE-vol,ZHawkes,14,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,Quadratic rough Heston,19,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,LHAR,2,0.416,0.519
+nasdaq100,1,all days,4241,MAE-vol,GJR-GARCH,12,0.0,0.0
+nasdaq100,1,all days,4241,MAE-vol,EGARCH,1,1.0,1.0
+nasdaq100,1,all days,4241,MAE-vol,APARCH,9,0.0,0.0125
+nasdaq100,1,all days,4241,MAE-vol,past 1-day vol (naive),18,0.0,0.0
+nasdaq100,1,to 2012,754,QLIKE,ELM split,5,0.623,0.663
+nasdaq100,1,to 2012,754,QLIKE,ELM rank 1,4,0.534,0.663
+nasdaq100,1,to 2012,754,QLIKE,ELM late combination,6,0.14,0.663
+nasdaq100,1,to 2012,754,QLIKE,GL direct,1,1.0,1.0
+nasdaq100,1,to 2012,754,QLIKE,Fall only PDV-GL,3,0.815,0.663
+nasdaq100,1,to 2012,754,QLIKE,GJR recalibrated,9,0.0095,0.1435
+nasdaq100,1,to 2012,754,QLIKE,HAR,14,0.0,0.0255
+nasdaq100,1,to 2012,754,QLIKE,log-HAR,20,0.0,0.0255
+nasdaq100,1,to 2012,754,QLIKE,GL activity only,11,0.0,0.0255
+nasdaq100,1,to 2012,754,QLIKE,GL 4-factor,2,0.8385,0.8385
+nasdaq100,1,to 2012,754,QLIKE,ARCH(1000),15,0.0,0.0255
+nasdaq100,1,to 2012,754,QLIKE,ARCH-TSPL,12,0.0,0.0255
+nasdaq100,1,to 2012,754,QLIKE,QARCH,10,0.623,0.663
+nasdaq100,1,to 2012,754,QLIKE,ZHawkes,16,0.0,0.0255
+nasdaq100,1,to 2012,754,QLIKE,Quadratic rough Heston,17,0.0,0.0255
+nasdaq100,1,to 2012,754,QLIKE,Threshold EWMA Heston,18,0.0,0.0255
+nasdaq100,1,to 2012,754,QLIKE,LHAR,19,0.001,0.0255
+nasdaq100,1,to 2012,754,QLIKE,GJR-GARCH,8,0.0225,0.3115
+nasdaq100,1,to 2012,754,QLIKE,EGARCH,13,0.0285,0.1435
+nasdaq100,1,to 2012,754,QLIKE,APARCH,7,0.0205,0.509
+nasdaq100,1,to 2012,754,QLIKE,past 1-day vol (naive),21,0.152,0.0255
+nasdaq100,1,to 2012,754,MSE-var,ELM split,3,0.9425,0.8035
+nasdaq100,1,to 2012,754,MSE-var,ELM rank 1,4,0.5775,0.8035
+nasdaq100,1,to 2012,754,MSE-var,ELM late combination,7,0.1625,0.624
+nasdaq100,1,to 2012,754,MSE-var,GL direct,1,1.0,1.0
+nasdaq100,1,to 2012,754,MSE-var,Fall only PDV-GL,6,0.494,0.6525
+nasdaq100,1,to 2012,754,MSE-var,GJR recalibrated,11,0.118,0.548
+nasdaq100,1,to 2012,754,MSE-var,HAR,16,0.0525,0.257
+nasdaq100,1,to 2012,754,MSE-var,log-HAR,21,0.0195,0.0045
+nasdaq100,1,to 2012,754,MSE-var,GL activity only,14,0.0845,0.548
+nasdaq100,1,to 2012,754,MSE-var,GL 4-factor,2,0.966,0.966
+nasdaq100,1,to 2012,754,MSE-var,ARCH(1000),19,0.007,0.0975
+nasdaq100,1,to 2012,754,MSE-var,ARCH-TSPL,13,0.0305,0.548
+nasdaq100,1,to 2012,754,MSE-var,QARCH,5,0.769,0.8035
+nasdaq100,1,to 2012,754,MSE-var,ZHawkes,8,0.0495,0.548
+nasdaq100,1,to 2012,754,MSE-var,Quadratic rough Heston,17,0.037,0.548
+nasdaq100,1,to 2012,754,MSE-var,Threshold EWMA Heston,18,0.003,0.2015
+nasdaq100,1,to 2012,754,MSE-var,LHAR,15,0.0525,0.548
+nasdaq100,1,to 2012,754,MSE-var,GJR-GARCH,9,0.1455,0.548
+nasdaq100,1,to 2012,754,MSE-var,EGARCH,12,0.121,0.548
+nasdaq100,1,to 2012,754,MSE-var,APARCH,10,0.133,0.548
+nasdaq100,1,to 2012,754,MSE-var,past 1-day vol (naive),20,0.0195,0.008
+nasdaq100,1,to 2012,754,MSE-vol,ELM split,1,1.0,1.0
+nasdaq100,1,to 2012,754,MSE-vol,ELM rank 1,5,0.1245,0.4555
+nasdaq100,1,to 2012,754,MSE-vol,ELM late combination,7,0.0075,0.4555
+nasdaq100,1,to 2012,754,MSE-vol,GL direct,3,0.812,0.645
+nasdaq100,1,to 2012,754,MSE-vol,Fall only PDV-GL,4,0.812,0.645
+nasdaq100,1,to 2012,754,MSE-vol,GJR recalibrated,9,0.1245,0.27
+nasdaq100,1,to 2012,754,MSE-vol,HAR,16,0.0,0.0
+nasdaq100,1,to 2012,754,MSE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,to 2012,754,MSE-vol,GL activity only,12,0.0305,0.1885
+nasdaq100,1,to 2012,754,MSE-vol,GL 4-factor,2,0.812,0.645
+nasdaq100,1,to 2012,754,MSE-vol,ARCH(1000),17,0.0,0.0005
+nasdaq100,1,to 2012,754,MSE-vol,ARCH-TSPL,14,0.0,0.006
+nasdaq100,1,to 2012,754,MSE-vol,QARCH,11,0.1815,0.4555
+nasdaq100,1,to 2012,754,MSE-vol,ZHawkes,13,0.006,0.27
+nasdaq100,1,to 2012,754,MSE-vol,Quadratic rough Heston,19,0.0,0.0
+nasdaq100,1,to 2012,754,MSE-vol,Threshold EWMA Heston,18,0.0,0.0
+nasdaq100,1,to 2012,754,MSE-vol,LHAR,15,0.019,0.101
+nasdaq100,1,to 2012,754,MSE-vol,GJR-GARCH,10,0.0505,0.2155
+nasdaq100,1,to 2012,754,MSE-vol,EGARCH,6,0.601,0.4555
+nasdaq100,1,to 2012,754,MSE-vol,APARCH,8,0.1245,0.4555
+nasdaq100,1,to 2012,754,MSE-vol,past 1-day vol (naive),20,0.0,0.0
+nasdaq100,1,to 2012,754,MAE-vol,ELM split,7,0.8755,0.9605
+nasdaq100,1,to 2012,754,MAE-vol,ELM rank 1,9,0.0125,0.077
+nasdaq100,1,to 2012,754,MAE-vol,ELM late combination,12,0.0025,0.0335
+nasdaq100,1,to 2012,754,MAE-vol,GL direct,6,0.8755,0.919
+nasdaq100,1,to 2012,754,MAE-vol,Fall only PDV-GL,4,0.8755,0.9605
+nasdaq100,1,to 2012,754,MAE-vol,GJR recalibrated,10,0.0025,0.144
+nasdaq100,1,to 2012,754,MAE-vol,HAR,16,0.0,0.0
+nasdaq100,1,to 2012,754,MAE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,to 2012,754,MAE-vol,GL activity only,13,0.0025,0.077
+nasdaq100,1,to 2012,754,MAE-vol,GL 4-factor,5,0.8755,0.9605
+nasdaq100,1,to 2012,754,MAE-vol,ARCH(1000),17,0.0,0.001
+nasdaq100,1,to 2012,754,MAE-vol,ARCH-TSPL,15,0.0,0.001
+nasdaq100,1,to 2012,754,MAE-vol,QARCH,2,0.911,0.9605
+nasdaq100,1,to 2012,754,MAE-vol,ZHawkes,14,0.0695,0.24
+nasdaq100,1,to 2012,754,MAE-vol,Quadratic rough Heston,19,0.0,0.0
+nasdaq100,1,to 2012,754,MAE-vol,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,1,to 2012,754,MAE-vol,LHAR,3,0.911,0.9605
+nasdaq100,1,to 2012,754,MAE-vol,GJR-GARCH,11,0.0005,0.0275
+nasdaq100,1,to 2012,754,MAE-vol,EGARCH,1,1.0,1.0
+nasdaq100,1,to 2012,754,MAE-vol,APARCH,8,0.001,0.24
+nasdaq100,1,to 2012,754,MAE-vol,past 1-day vol (naive),18,0.0,0.001
+nasdaq100,1,2013 on,3487,QLIKE,ELM split,6,0.2085,0.2735
+nasdaq100,1,2013 on,3487,QLIKE,ELM rank 1,4,0.2085,0.2735
+nasdaq100,1,2013 on,3487,QLIKE,ELM late combination,5,0.2075,0.2735
+nasdaq100,1,2013 on,3487,QLIKE,GL direct,3,0.144,0.2735
+nasdaq100,1,2013 on,3487,QLIKE,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,1,2013 on,3487,QLIKE,GJR recalibrated,9,0.0,0.03
+nasdaq100,1,2013 on,3487,QLIKE,HAR,12,0.0,0.006
+nasdaq100,1,2013 on,3487,QLIKE,log-HAR,20,0.0,0.0025
+nasdaq100,1,2013 on,3487,QLIKE,GL activity only,10,0.0,0.03
+nasdaq100,1,2013 on,3487,QLIKE,GL 4-factor,2,0.7835,0.7835
+nasdaq100,1,2013 on,3487,QLIKE,ARCH(1000),14,0.0,0.0025
+nasdaq100,1,2013 on,3487,QLIKE,ARCH-TSPL,11,0.0,0.03
+nasdaq100,1,2013 on,3487,QLIKE,QARCH,18,0.0335,0.03
+nasdaq100,1,2013 on,3487,QLIKE,ZHawkes,15,0.0,0.0025
+nasdaq100,1,2013 on,3487,QLIKE,Quadratic rough Heston,16,0.0,0.0025
+nasdaq100,1,2013 on,3487,QLIKE,Threshold EWMA Heston,17,0.0,0.0025
+nasdaq100,1,2013 on,3487,QLIKE,LHAR,19,0.0,0.0025
+nasdaq100,1,2013 on,3487,QLIKE,GJR-GARCH,8,0.0,0.03
+nasdaq100,1,2013 on,3487,QLIKE,EGARCH,13,0.0,0.03
+nasdaq100,1,2013 on,3487,QLIKE,APARCH,7,0.001,0.03
+nasdaq100,1,2013 on,3487,QLIKE,past 1-day vol (naive),21,0.006,0.0025
+nasdaq100,1,2013 on,3487,MSE-var,ELM split,2,0.508,0.769
+nasdaq100,1,2013 on,3487,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,1,2013 on,3487,MSE-var,ELM late combination,6,0.508,0.769
+nasdaq100,1,2013 on,3487,MSE-var,GL direct,5,0.4355,0.769
+nasdaq100,1,2013 on,3487,MSE-var,Fall only PDV-GL,3,0.508,0.769
+nasdaq100,1,2013 on,3487,MSE-var,GJR recalibrated,12,0.412,0.674
+nasdaq100,1,2013 on,3487,MSE-var,HAR,17,0.228,0.2325
+nasdaq100,1,2013 on,3487,MSE-var,log-HAR,21,0.1025,0.0275
+nasdaq100,1,2013 on,3487,MSE-var,GL activity only,16,0.2285,0.327
+nasdaq100,1,2013 on,3487,MSE-var,GL 4-factor,4,0.508,0.769
+nasdaq100,1,2013 on,3487,MSE-var,ARCH(1000),18,0.1825,0.2225
+nasdaq100,1,2013 on,3487,MSE-var,ARCH-TSPL,14,0.2285,0.3685
+nasdaq100,1,2013 on,3487,MSE-var,QARCH,7,0.2285,0.769
+nasdaq100,1,2013 on,3487,MSE-var,ZHawkes,11,0.229,0.6655
+nasdaq100,1,2013 on,3487,MSE-var,Quadratic rough Heston,15,0.508,0.769
+nasdaq100,1,2013 on,3487,MSE-var,Threshold EWMA Heston,19,0.508,0.6655
+nasdaq100,1,2013 on,3487,MSE-var,LHAR,13,0.179,0.3355
+nasdaq100,1,2013 on,3487,MSE-var,GJR-GARCH,10,0.508,0.769
+nasdaq100,1,2013 on,3487,MSE-var,EGARCH,8,0.229,0.769
+nasdaq100,1,2013 on,3487,MSE-var,APARCH,9,0.3565,0.769
+nasdaq100,1,2013 on,3487,MSE-var,past 1-day vol (naive),20,0.158,0.084
+nasdaq100,1,2013 on,3487,MSE-vol,ELM split,1,1.0,1.0
+nasdaq100,1,2013 on,3487,MSE-vol,ELM rank 1,3,0.2725,0.585
+nasdaq100,1,2013 on,3487,MSE-vol,ELM late combination,2,0.4355,0.585
+nasdaq100,1,2013 on,3487,MSE-vol,GL direct,6,0.263,0.171
+nasdaq100,1,2013 on,3487,MSE-vol,Fall only PDV-GL,4,0.3705,0.585
+nasdaq100,1,2013 on,3487,MSE-vol,GJR recalibrated,10,0.012,0.012
+nasdaq100,1,2013 on,3487,MSE-vol,HAR,17,0.0,0.0
+nasdaq100,1,2013 on,3487,MSE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,2013 on,3487,MSE-vol,GL activity only,12,0.0055,0.012
+nasdaq100,1,2013 on,3487,MSE-vol,GL 4-factor,5,0.2725,0.232
+nasdaq100,1,2013 on,3487,MSE-vol,ARCH(1000),16,0.0005,0.001
+nasdaq100,1,2013 on,3487,MSE-vol,ARCH-TSPL,14,0.0,0.001
+nasdaq100,1,2013 on,3487,MSE-vol,QARCH,9,0.0005,0.012
+nasdaq100,1,2013 on,3487,MSE-vol,ZHawkes,15,0.0005,0.0025
+nasdaq100,1,2013 on,3487,MSE-vol,Quadratic rough Heston,18,0.0,0.0
+nasdaq100,1,2013 on,3487,MSE-vol,Threshold EWMA Heston,19,0.0,0.0
+nasdaq100,1,2013 on,3487,MSE-vol,LHAR,13,0.0005,0.0025
+nasdaq100,1,2013 on,3487,MSE-vol,GJR-GARCH,11,0.0075,0.012
+nasdaq100,1,2013 on,3487,MSE-vol,EGARCH,7,0.0865,0.0905
+nasdaq100,1,2013 on,3487,MSE-vol,APARCH,8,0.029,0.0315
+nasdaq100,1,2013 on,3487,MSE-vol,past 1-day vol (naive),20,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,ELM split,6,0.2415,0.3975
+nasdaq100,1,2013 on,3487,MAE-vol,ELM rank 1,9,0.0,0.0425
+nasdaq100,1,2013 on,3487,MAE-vol,ELM late combination,7,0.2255,0.3665
+nasdaq100,1,2013 on,3487,MAE-vol,GL direct,5,0.241,0.3975
+nasdaq100,1,2013 on,3487,MAE-vol,Fall only PDV-GL,3,0.272,0.5305
+nasdaq100,1,2013 on,3487,MAE-vol,GJR recalibrated,11,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,HAR,17,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,GL activity only,13,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,GL 4-factor,4,0.241,0.3975
+nasdaq100,1,2013 on,3487,MAE-vol,ARCH(1000),16,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,ARCH-TSPL,15,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,QARCH,8,0.182,0.2715
+nasdaq100,1,2013 on,3487,MAE-vol,ZHawkes,14,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,Quadratic rough Heston,19,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,LHAR,2,0.485,0.5305
+nasdaq100,1,2013 on,3487,MAE-vol,GJR-GARCH,12,0.0,0.0
+nasdaq100,1,2013 on,3487,MAE-vol,EGARCH,1,1.0,1.0
+nasdaq100,1,2013 on,3487,MAE-vol,APARCH,10,0.0,0.022
+nasdaq100,1,2013 on,3487,MAE-vol,past 1-day vol (naive),18,0.0,0.0
+nasdaq100,1,vol index >= 30,489,QLIKE,ELM split,1,1.0,1.0
+nasdaq100,1,vol index >= 30,489,QLIKE,ELM rank 1,4,0.7805,0.874
+nasdaq100,1,vol index >= 30,489,QLIKE,ELM late combination,6,0.455,0.874
+nasdaq100,1,vol index >= 30,489,QLIKE,GL direct,5,0.455,0.874
+nasdaq100,1,vol index >= 30,489,QLIKE,Fall only PDV-GL,2,0.7805,0.874
+nasdaq100,1,vol index >= 30,489,QLIKE,GJR recalibrated,11,0.11,0.787
+nasdaq100,1,vol index >= 30,489,QLIKE,HAR,12,0.1475,0.787
+nasdaq100,1,vol index >= 30,489,QLIKE,log-HAR,18,0.0,0.0465
+nasdaq100,1,vol index >= 30,489,QLIKE,GL activity only,14,0.284,0.787
+nasdaq100,1,vol index >= 30,489,QLIKE,GL 4-factor,3,0.7805,0.874
+nasdaq100,1,vol index >= 30,489,QLIKE,ARCH(1000),17,0.183,0.7015
+nasdaq100,1,vol index >= 30,489,QLIKE,ARCH-TSPL,13,0.3075,0.787
+nasdaq100,1,vol index >= 30,489,QLIKE,QARCH,20,0.74,0.787
+nasdaq100,1,vol index >= 30,489,QLIKE,ZHawkes,8,0.7805,0.874
+nasdaq100,1,vol index >= 30,489,QLIKE,Quadratic rough Heston,15,0.455,0.787
+nasdaq100,1,vol index >= 30,489,QLIKE,Threshold EWMA Heston,16,0.3185,0.7015
+nasdaq100,1,vol index >= 30,489,QLIKE,LHAR,19,0.7065,0.7015
+nasdaq100,1,vol index >= 30,489,QLIKE,GJR-GARCH,7,0.3075,0.787
+nasdaq100,1,vol index >= 30,489,QLIKE,EGARCH,10,0.284,0.787
+nasdaq100,1,vol index >= 30,489,QLIKE,APARCH,9,0.2955,0.787
+nasdaq100,1,vol index >= 30,489,QLIKE,past 1-day vol (naive),21,0.396,0.0465
+nasdaq100,1,vol index >= 30,489,MSE-var,ELM split,2,0.685,0.887
+nasdaq100,1,vol index >= 30,489,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,1,vol index >= 30,489,MSE-var,ELM late combination,8,0.685,0.8585
+nasdaq100,1,vol index >= 30,489,MSE-var,GL direct,5,0.685,0.887
+nasdaq100,1,vol index >= 30,489,MSE-var,Fall only PDV-GL,3,0.685,0.887
+nasdaq100,1,vol index >= 30,489,MSE-var,GJR recalibrated,14,0.5485,0.7985
+nasdaq100,1,vol index >= 30,489,MSE-var,HAR,17,0.3485,0.236
+nasdaq100,1,vol index >= 30,489,MSE-var,log-HAR,21,0.247,0.0855
+nasdaq100,1,vol index >= 30,489,MSE-var,GL activity only,16,0.286,0.236
+nasdaq100,1,vol index >= 30,489,MSE-var,GL 4-factor,4,0.685,0.887
+nasdaq100,1,vol index >= 30,489,MSE-var,ARCH(1000),19,0.3185,0.309
+nasdaq100,1,vol index >= 30,489,MSE-var,ARCH-TSPL,15,0.302,0.328
+nasdaq100,1,vol index >= 30,489,MSE-var,QARCH,6,0.685,0.887
+nasdaq100,1,vol index >= 30,489,MSE-var,ZHawkes,7,0.685,0.887
+nasdaq100,1,vol index >= 30,489,MSE-var,Quadratic rough Heston,13,0.685,0.887
+nasdaq100,1,vol index >= 30,489,MSE-var,Threshold EWMA Heston,18,0.685,0.812
+nasdaq100,1,vol index >= 30,489,MSE-var,LHAR,11,0.468,0.7985
+nasdaq100,1,vol index >= 30,489,MSE-var,GJR-GARCH,12,0.685,0.8585
+nasdaq100,1,vol index >= 30,489,MSE-var,EGARCH,9,0.393,0.841
+nasdaq100,1,vol index >= 30,489,MSE-var,APARCH,10,0.468,0.812
+nasdaq100,1,vol index >= 30,489,MSE-var,past 1-day vol (naive),20,0.234,0.1215
+nasdaq100,1,vol index >= 30,489,MSE-vol,ELM split,1,1.0,1.0
+nasdaq100,1,vol index >= 30,489,MSE-vol,ELM rank 1,2,0.4235,0.661
+nasdaq100,1,vol index >= 30,489,MSE-vol,ELM late combination,3,0.4235,0.661
+nasdaq100,1,vol index >= 30,489,MSE-vol,GL direct,8,0.0725,0.4445
+nasdaq100,1,vol index >= 30,489,MSE-vol,Fall only PDV-GL,5,0.0725,0.661
+nasdaq100,1,vol index >= 30,489,MSE-vol,GJR recalibrated,17,0.1975,0.4445
+nasdaq100,1,vol index >= 30,489,MSE-vol,HAR,16,0.2485,0.4445
+nasdaq100,1,vol index >= 30,489,MSE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,vol index >= 30,489,MSE-vol,GL activity only,15,0.1975,0.4445
+nasdaq100,1,vol index >= 30,489,MSE-vol,GL 4-factor,7,0.075,0.487
+nasdaq100,1,vol index >= 30,489,MSE-vol,ARCH(1000),18,0.1975,0.4445
+nasdaq100,1,vol index >= 30,489,MSE-vol,ARCH-TSPL,13,0.1975,0.4445
+nasdaq100,1,vol index >= 30,489,MSE-vol,QARCH,11,0.0055,0.4445
+nasdaq100,1,vol index >= 30,489,MSE-vol,ZHawkes,6,0.4235,0.661
+nasdaq100,1,vol index >= 30,489,MSE-vol,Quadratic rough Heston,4,0.4235,0.661
+nasdaq100,1,vol index >= 30,489,MSE-vol,Threshold EWMA Heston,9,0.4235,0.661
+nasdaq100,1,vol index >= 30,489,MSE-vol,LHAR,19,0.002,0.0025
+nasdaq100,1,vol index >= 30,489,MSE-vol,GJR-GARCH,14,0.1975,0.4445
+nasdaq100,1,vol index >= 30,489,MSE-vol,EGARCH,12,0.0605,0.366
+nasdaq100,1,vol index >= 30,489,MSE-vol,APARCH,10,0.1975,0.4445
+nasdaq100,1,vol index >= 30,489,MSE-vol,past 1-day vol (naive),20,0.0,0.0
+nasdaq100,1,vol index >= 30,489,MAE-vol,ELM split,2,0.858,0.858
+nasdaq100,1,vol index >= 30,489,MAE-vol,ELM rank 1,5,0.311,0.6135
+nasdaq100,1,vol index >= 30,489,MAE-vol,ELM late combination,4,0.6465,0.8355
+nasdaq100,1,vol index >= 30,489,MAE-vol,GL direct,11,0.0075,0.1325
+nasdaq100,1,vol index >= 30,489,MAE-vol,Fall only PDV-GL,9,0.002,0.0795
+nasdaq100,1,vol index >= 30,489,MAE-vol,GJR recalibrated,18,0.044,0.0795
+nasdaq100,1,vol index >= 30,489,MAE-vol,HAR,13,0.275,0.2475
+nasdaq100,1,vol index >= 30,489,MAE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,vol index >= 30,489,MAE-vol,GL activity only,15,0.138,0.1655
+nasdaq100,1,vol index >= 30,489,MAE-vol,GL 4-factor,10,0.0055,0.1415
+nasdaq100,1,vol index >= 30,489,MAE-vol,ARCH(1000),7,0.311,0.3745
+nasdaq100,1,vol index >= 30,489,MAE-vol,ARCH-TSPL,12,0.1675,0.217
+nasdaq100,1,vol index >= 30,489,MAE-vol,QARCH,16,0.0015,0.078
+nasdaq100,1,vol index >= 30,489,MAE-vol,ZHawkes,6,0.495,0.6135
+nasdaq100,1,vol index >= 30,489,MAE-vol,Quadratic rough Heston,1,1.0,1.0
+nasdaq100,1,vol index >= 30,489,MAE-vol,Threshold EWMA Heston,3,0.664,0.8355
+nasdaq100,1,vol index >= 30,489,MAE-vol,LHAR,19,0.0,0.0
+nasdaq100,1,vol index >= 30,489,MAE-vol,GJR-GARCH,17,0.0425,0.0795
+nasdaq100,1,vol index >= 30,489,MAE-vol,EGARCH,14,0.002,0.074
+nasdaq100,1,vol index >= 30,489,MAE-vol,APARCH,8,0.118,0.217
+nasdaq100,1,vol index >= 30,489,MAE-vol,past 1-day vol (naive),20,0.0,0.0
+nasdaq100,1,vol index < 15,559,QLIKE,ELM split,9,0.0545,0.551
+nasdaq100,1,vol index < 15,559,QLIKE,ELM rank 1,10,0.0005,0.4455
+nasdaq100,1,vol index < 15,559,QLIKE,ELM late combination,8,0.0475,0.551
+nasdaq100,1,vol index < 15,559,QLIKE,GL direct,2,0.253,0.568
+nasdaq100,1,vol index < 15,559,QLIKE,Fall only PDV-GL,3,0.583,0.568
+nasdaq100,1,vol index < 15,559,QLIKE,GJR recalibrated,7,0.0115,0.5055
+nasdaq100,1,vol index < 15,559,QLIKE,HAR,16,0.0,0.002
+nasdaq100,1,vol index < 15,559,QLIKE,log-HAR,20,0.0,0.002
+nasdaq100,1,vol index < 15,559,QLIKE,GL activity only,6,0.002,0.551
+nasdaq100,1,vol index < 15,559,QLIKE,GL 4-factor,1,1.0,1.0
+nasdaq100,1,vol index < 15,559,QLIKE,ARCH(1000),14,0.0,0.0315
+nasdaq100,1,vol index < 15,559,QLIKE,ARCH-TSPL,13,0.0,0.0315
+nasdaq100,1,vol index < 15,559,QLIKE,QARCH,4,0.583,0.551
+nasdaq100,1,vol index < 15,559,QLIKE,ZHawkes,15,0.0035,0.0315
+nasdaq100,1,vol index < 15,559,QLIKE,Quadratic rough Heston,18,0.0,0.002
+nasdaq100,1,vol index < 15,559,QLIKE,Threshold EWMA Heston,19,0.0,0.002
+nasdaq100,1,vol index < 15,559,QLIKE,LHAR,17,0.006,0.028
+nasdaq100,1,vol index < 15,559,QLIKE,GJR-GARCH,11,0.0075,0.215
+nasdaq100,1,vol index < 15,559,QLIKE,EGARCH,12,0.229,0.551
+nasdaq100,1,vol index < 15,559,QLIKE,APARCH,5,0.0115,0.551
+nasdaq100,1,vol index < 15,559,QLIKE,past 1-day vol (naive),21,0.0115,0.002
+nasdaq100,1,vol index < 15,559,MSE-var,ELM split,12,0.0,0.0165
+nasdaq100,1,vol index < 15,559,MSE-var,ELM rank 1,11,0.0,0.0165
+nasdaq100,1,vol index < 15,559,MSE-var,ELM late combination,9,0.0,0.0165
+nasdaq100,1,vol index < 15,559,MSE-var,GL direct,3,0.126,0.613
+nasdaq100,1,vol index < 15,559,MSE-var,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,1,vol index < 15,559,MSE-var,GJR recalibrated,10,0.0,0.0165
+nasdaq100,1,vol index < 15,559,MSE-var,HAR,17,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-var,log-HAR,21,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-var,GL activity only,8,0.0,0.0165
+nasdaq100,1,vol index < 15,559,MSE-var,GL 4-factor,2,0.7215,0.7215
+nasdaq100,1,vol index < 15,559,MSE-var,ARCH(1000),14,0.0,0.0165
+nasdaq100,1,vol index < 15,559,MSE-var,ARCH-TSPL,15,0.0,0.002
+nasdaq100,1,vol index < 15,559,MSE-var,QARCH,6,0.3085,0.3395
+nasdaq100,1,vol index < 15,559,MSE-var,ZHawkes,16,0.0,0.002
+nasdaq100,1,vol index < 15,559,MSE-var,Quadratic rough Heston,19,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-var,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-var,LHAR,5,0.6595,0.5805
+nasdaq100,1,vol index < 15,559,MSE-var,GJR-GARCH,13,0.0,0.0165
+nasdaq100,1,vol index < 15,559,MSE-var,EGARCH,4,0.6595,0.613
+nasdaq100,1,vol index < 15,559,MSE-var,APARCH,7,0.0,0.0165
+nasdaq100,1,vol index < 15,559,MSE-var,past 1-day vol (naive),18,0.011,0.0165
+nasdaq100,1,vol index < 15,559,MSE-vol,ELM split,13,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,ELM rank 1,14,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,ELM late combination,10,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,GL direct,6,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,Fall only PDV-GL,4,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,GJR recalibrated,9,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,HAR,18,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,GL activity only,8,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,GL 4-factor,5,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,ARCH(1000),11,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,ARCH-TSPL,16,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,QARCH,3,0.0,0.0105
+nasdaq100,1,vol index < 15,559,MSE-vol,ZHawkes,17,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,Quadratic rough Heston,19,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,LHAR,1,1.0,1.0
+nasdaq100,1,vol index < 15,559,MSE-vol,GJR-GARCH,12,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,EGARCH,2,0.0,0.0105
+nasdaq100,1,vol index < 15,559,MSE-vol,APARCH,7,0.0,0.0
+nasdaq100,1,vol index < 15,559,MSE-vol,past 1-day vol (naive),15,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,ELM split,14,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,ELM rank 1,15,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,ELM late combination,12,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,GL direct,6,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,Fall only PDV-GL,4,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,GJR recalibrated,10,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,HAR,18,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,GL activity only,9,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,GL 4-factor,5,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,ARCH(1000),11,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,ARCH-TSPL,16,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,QARCH,3,0.0,0.002
+nasdaq100,1,vol index < 15,559,MAE-vol,ZHawkes,17,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,Quadratic rough Heston,19,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,LHAR,1,1.0,1.0
+nasdaq100,1,vol index < 15,559,MAE-vol,GJR-GARCH,13,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,EGARCH,2,0.0,0.002
+nasdaq100,1,vol index < 15,559,MAE-vol,APARCH,8,0.0,0.0
+nasdaq100,1,vol index < 15,559,MAE-vol,past 1-day vol (naive),7,0.0,0.0
+nasdaq100,1,2020-2022,756,QLIKE,ELM split,3,0.6245,0.9235
+nasdaq100,1,2020-2022,756,QLIKE,ELM rank 1,5,0.6245,0.9235
+nasdaq100,1,2020-2022,756,QLIKE,ELM late combination,8,0.57,0.8405
+nasdaq100,1,2020-2022,756,QLIKE,GL direct,4,0.6245,0.9235
+nasdaq100,1,2020-2022,756,QLIKE,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,1,2020-2022,756,QLIKE,GJR recalibrated,9,0.185,0.628
+nasdaq100,1,2020-2022,756,QLIKE,HAR,10,0.1515,0.607
+nasdaq100,1,2020-2022,756,QLIKE,log-HAR,19,0.0,0.003
+nasdaq100,1,2020-2022,756,QLIKE,GL activity only,12,0.214,0.607
+nasdaq100,1,2020-2022,756,QLIKE,GL 4-factor,2,0.6245,0.9235
+nasdaq100,1,2020-2022,756,QLIKE,ARCH(1000),16,0.006,0.207
+nasdaq100,1,2020-2022,756,QLIKE,ARCH-TSPL,13,0.214,0.607
+nasdaq100,1,2020-2022,756,QLIKE,QARCH,18,0.57,0.476
+nasdaq100,1,2020-2022,756,QLIKE,ZHawkes,15,0.0025,0.285
+nasdaq100,1,2020-2022,756,QLIKE,Quadratic rough Heston,14,0.05,0.3645
+nasdaq100,1,2020-2022,756,QLIKE,Threshold EWMA Heston,17,0.046,0.198
+nasdaq100,1,2020-2022,756,QLIKE,LHAR,20,0.2785,0.198
+nasdaq100,1,2020-2022,756,QLIKE,GJR-GARCH,7,0.4085,0.8405
+nasdaq100,1,2020-2022,756,QLIKE,EGARCH,11,0.2145,0.607
+nasdaq100,1,2020-2022,756,QLIKE,APARCH,6,0.563,0.8405
+nasdaq100,1,2020-2022,756,QLIKE,past 1-day vol (naive),21,0.046,0.003
+nasdaq100,1,2020-2022,756,MSE-var,ELM split,2,0.6575,0.853
+nasdaq100,1,2020-2022,756,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,1,2020-2022,756,MSE-var,ELM late combination,8,0.6575,0.853
+nasdaq100,1,2020-2022,756,MSE-var,GL direct,5,0.5295,0.853
+nasdaq100,1,2020-2022,756,MSE-var,Fall only PDV-GL,3,0.6575,0.853
+nasdaq100,1,2020-2022,756,MSE-var,GJR recalibrated,13,0.5405,0.709
+nasdaq100,1,2020-2022,756,MSE-var,HAR,16,0.453,0.708
+nasdaq100,1,2020-2022,756,MSE-var,log-HAR,21,0.3425,0.115
+nasdaq100,1,2020-2022,756,MSE-var,GL activity only,15,0.441,0.709
+nasdaq100,1,2020-2022,756,MSE-var,GL 4-factor,4,0.543,0.853
+nasdaq100,1,2020-2022,756,MSE-var,ARCH(1000),17,0.313,0.563
+nasdaq100,1,2020-2022,756,MSE-var,ARCH-TSPL,14,0.453,0.709
+nasdaq100,1,2020-2022,756,MSE-var,QARCH,7,0.4235,0.7915
+nasdaq100,1,2020-2022,756,MSE-var,ZHawkes,11,0.4235,0.709
+nasdaq100,1,2020-2022,756,MSE-var,Quadratic rough Heston,18,0.453,0.709
+nasdaq100,1,2020-2022,756,MSE-var,Threshold EWMA Heston,19,0.5295,0.709
+nasdaq100,1,2020-2022,756,MSE-var,LHAR,12,0.4235,0.709
+nasdaq100,1,2020-2022,756,MSE-var,GJR-GARCH,10,0.6575,0.853
+nasdaq100,1,2020-2022,756,MSE-var,EGARCH,6,0.539,0.8405
+nasdaq100,1,2020-2022,756,MSE-var,APARCH,9,0.543,0.7915
+nasdaq100,1,2020-2022,756,MSE-var,past 1-day vol (naive),20,0.4235,0.3705
+nasdaq100,1,2020-2022,756,MSE-vol,ELM split,2,0.9475,0.964
+nasdaq100,1,2020-2022,756,MSE-vol,ELM rank 1,1,1.0,1.0
+nasdaq100,1,2020-2022,756,MSE-vol,ELM late combination,3,0.9475,0.964
+nasdaq100,1,2020-2022,756,MSE-vol,GL direct,7,0.2045,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,Fall only PDV-GL,4,0.2045,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,GJR recalibrated,12,0.3305,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,HAR,14,0.3305,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,log-HAR,21,0.0005,0.0005
+nasdaq100,1,2020-2022,756,MSE-vol,GL activity only,15,0.2045,0.4105
+nasdaq100,1,2020-2022,756,MSE-vol,GL 4-factor,5,0.2045,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,ARCH(1000),19,0.02,0.0525
+nasdaq100,1,2020-2022,756,MSE-vol,ARCH-TSPL,13,0.1965,0.417
+nasdaq100,1,2020-2022,756,MSE-vol,QARCH,8,0.1155,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,ZHawkes,17,0.0785,0.1065
+nasdaq100,1,2020-2022,756,MSE-vol,Quadratic rough Heston,10,0.1965,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,Threshold EWMA Heston,16,0.2045,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,LHAR,18,0.032,0.098
+nasdaq100,1,2020-2022,756,MSE-vol,GJR-GARCH,11,0.3305,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,EGARCH,9,0.1255,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,APARCH,6,0.3305,0.6855
+nasdaq100,1,2020-2022,756,MSE-vol,past 1-day vol (naive),20,0.0,0.0005
+nasdaq100,1,2020-2022,756,MAE-vol,ELM split,3,0.435,0.775
+nasdaq100,1,2020-2022,756,MAE-vol,ELM rank 1,2,0.7155,0.775
+nasdaq100,1,2020-2022,756,MAE-vol,ELM late combination,1,1.0,1.0
+nasdaq100,1,2020-2022,756,MAE-vol,GL direct,9,0.2055,0.775
+nasdaq100,1,2020-2022,756,MAE-vol,Fall only PDV-GL,6,0.0815,0.775
+nasdaq100,1,2020-2022,756,MAE-vol,GJR recalibrated,13,0.205,0.6245
+nasdaq100,1,2020-2022,756,MAE-vol,HAR,15,0.0495,0.2295
+nasdaq100,1,2020-2022,756,MAE-vol,log-HAR,21,0.0,0.0
+nasdaq100,1,2020-2022,756,MAE-vol,GL activity only,16,0.0585,0.1335
+nasdaq100,1,2020-2022,756,MAE-vol,GL 4-factor,8,0.1345,0.7435
+nasdaq100,1,2020-2022,756,MAE-vol,ARCH(1000),19,0.0045,0.021
+nasdaq100,1,2020-2022,756,MAE-vol,ARCH-TSPL,17,0.021,0.0595
+nasdaq100,1,2020-2022,756,MAE-vol,QARCH,5,0.2635,0.775
+nasdaq100,1,2020-2022,756,MAE-vol,ZHawkes,18,0.02,0.067
+nasdaq100,1,2020-2022,756,MAE-vol,Quadratic rough Heston,10,0.2535,0.775
+nasdaq100,1,2020-2022,756,MAE-vol,Threshold EWMA Heston,14,0.232,0.775
+nasdaq100,1,2020-2022,756,MAE-vol,LHAR,12,0.205,0.693
+nasdaq100,1,2020-2022,756,MAE-vol,GJR-GARCH,11,0.2055,0.7075
+nasdaq100,1,2020-2022,756,MAE-vol,EGARCH,7,0.2055,0.775
+nasdaq100,1,2020-2022,756,MAE-vol,APARCH,4,0.2635,0.775
+nasdaq100,1,2020-2022,756,MAE-vol,past 1-day vol (naive),20,0.0,0.0
+nasdaq100,5,all days,4234,QLIKE,ELM split,4,0.5595,0.4665
+nasdaq100,5,all days,4234,QLIKE,ELM rank 1,5,0.5595,0.4665
+nasdaq100,5,all days,4234,QLIKE,ELM late combination,6,0.5145,0.343
+nasdaq100,5,all days,4234,QLIKE,GL direct,3,0.3885,0.4665
+nasdaq100,5,all days,4234,QLIKE,Fall only PDV-GL,2,0.988,0.988
+nasdaq100,5,all days,4234,QLIKE,GJR recalibrated,9,0.0025,0.0675
+nasdaq100,5,all days,4234,QLIKE,HAR,13,0.0,0.0675
+nasdaq100,5,all days,4234,QLIKE,log-HAR,12,0.0,0.0675
+nasdaq100,5,all days,4234,QLIKE,GL activity only,10,0.0,0.0675
+nasdaq100,5,all days,4234,QLIKE,GL 4-factor,1,1.0,1.0
+nasdaq100,5,all days,4234,QLIKE,ARCH(1000),14,0.0,0.0675
+nasdaq100,5,all days,4234,QLIKE,ARCH-TSPL,11,0.0,0.0675
+nasdaq100,5,all days,4234,QLIKE,QARCH,18,0.0365,0.0675
+nasdaq100,5,all days,4234,QLIKE,ZHawkes,15,0.0,0.0675
+nasdaq100,5,all days,4234,QLIKE,Quadratic rough Heston,17,0.0,0.0
+nasdaq100,5,all days,4234,QLIKE,Threshold EWMA Heston,19,0.0,0.0
+nasdaq100,5,all days,4234,QLIKE,LHAR,20,0.0,0.0
+nasdaq100,5,all days,4234,QLIKE,GJR-GARCH,8,0.007,0.0675
+nasdaq100,5,all days,4234,QLIKE,EGARCH,16,0.0,0.0675
+nasdaq100,5,all days,4234,QLIKE,APARCH,7,0.055,0.0675
+nasdaq100,5,all days,4234,QLIKE,past 5-day vol (naive),21,0.0,0.0
+nasdaq100,5,all days,4234,MSE-var,ELM split,2,0.572,0.572
+nasdaq100,5,all days,4234,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,5,all days,4234,MSE-var,ELM late combination,3,0.4155,0.528
+nasdaq100,5,all days,4234,MSE-var,GL direct,6,0.3505,0.528
+nasdaq100,5,all days,4234,MSE-var,Fall only PDV-GL,4,0.3505,0.528
+nasdaq100,5,all days,4234,MSE-var,GJR recalibrated,13,0.3505,0.528
+nasdaq100,5,all days,4234,MSE-var,HAR,18,0.1795,0.2855
+nasdaq100,5,all days,4234,MSE-var,log-HAR,17,0.146,0.328
+nasdaq100,5,all days,4234,MSE-var,GL activity only,14,0.1215,0.469
+nasdaq100,5,all days,4234,MSE-var,GL 4-factor,5,0.3505,0.528
+nasdaq100,5,all days,4234,MSE-var,ARCH(1000),16,0.11,0.3965
+nasdaq100,5,all days,4234,MSE-var,ARCH-TSPL,15,0.145,0.469
+nasdaq100,5,all days,4234,MSE-var,QARCH,7,0.292,0.528
+nasdaq100,5,all days,4234,MSE-var,ZHawkes,12,0.183,0.528
+nasdaq100,5,all days,4234,MSE-var,Quadratic rough Heston,19,0.3505,0.528
+nasdaq100,5,all days,4234,MSE-var,Threshold EWMA Heston,20,0.292,0.469
+nasdaq100,5,all days,4234,MSE-var,LHAR,10,0.0955,0.528
+nasdaq100,5,all days,4234,MSE-var,GJR-GARCH,11,0.3505,0.528
+nasdaq100,5,all days,4234,MSE-var,EGARCH,8,0.2715,0.528
+nasdaq100,5,all days,4234,MSE-var,APARCH,9,0.326,0.528
+nasdaq100,5,all days,4234,MSE-var,past 5-day vol (naive),21,0.3505,0.469
+nasdaq100,5,all days,4234,MSE-vol,ELM split,1,1.0,1.0
+nasdaq100,5,all days,4234,MSE-vol,ELM rank 1,3,0.666,0.8635
+nasdaq100,5,all days,4234,MSE-vol,ELM late combination,2,0.678,0.8635
+nasdaq100,5,all days,4234,MSE-vol,GL direct,6,0.309,0.377
+nasdaq100,5,all days,4234,MSE-vol,Fall only PDV-GL,4,0.678,0.8635
+nasdaq100,5,all days,4234,MSE-vol,GJR recalibrated,11,0.001,0.004
+nasdaq100,5,all days,4234,MSE-vol,HAR,18,0.0,0.0
+nasdaq100,5,all days,4234,MSE-vol,log-HAR,15,0.0,0.001
+nasdaq100,5,all days,4234,MSE-vol,GL activity only,12,0.0,0.002
+nasdaq100,5,all days,4234,MSE-vol,GL 4-factor,5,0.5335,0.514
+nasdaq100,5,all days,4234,MSE-vol,ARCH(1000),16,0.0,0.002
+nasdaq100,5,all days,4234,MSE-vol,ARCH-TSPL,13,0.0,0.001
+nasdaq100,5,all days,4234,MSE-vol,QARCH,9,0.005,0.012
+nasdaq100,5,all days,4234,MSE-vol,ZHawkes,14,0.0,0.002
+nasdaq100,5,all days,4234,MSE-vol,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,5,all days,4234,MSE-vol,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,5,all days,4234,MSE-vol,LHAR,17,0.0,0.001
+nasdaq100,5,all days,4234,MSE-vol,GJR-GARCH,10,0.001,0.004
+nasdaq100,5,all days,4234,MSE-vol,EGARCH,8,0.005,0.012
+nasdaq100,5,all days,4234,MSE-vol,APARCH,7,0.005,0.012
+nasdaq100,5,all days,4234,MSE-vol,past 5-day vol (naive),19,0.001,0.002
+nasdaq100,5,all days,4234,MAE-vol,ELM split,5,0.58,0.873
+nasdaq100,5,all days,4234,MAE-vol,ELM rank 1,6,0.0,0.242
+nasdaq100,5,all days,4234,MAE-vol,ELM late combination,2,0.58,0.873
+nasdaq100,5,all days,4234,MAE-vol,GL direct,3,0.056,0.873
+nasdaq100,5,all days,4234,MAE-vol,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,5,all days,4234,MAE-vol,GJR recalibrated,11,0.0,0.0005
+nasdaq100,5,all days,4234,MAE-vol,HAR,19,0.0,0.0
+nasdaq100,5,all days,4234,MAE-vol,log-HAR,14,0.0,0.0
+nasdaq100,5,all days,4234,MAE-vol,GL activity only,10,0.0,0.0005
+nasdaq100,5,all days,4234,MAE-vol,GL 4-factor,4,0.038,0.873
+nasdaq100,5,all days,4234,MAE-vol,ARCH(1000),13,0.0,0.0005
+nasdaq100,5,all days,4234,MAE-vol,ARCH-TSPL,15,0.0,0.0
+nasdaq100,5,all days,4234,MAE-vol,QARCH,9,0.0,0.008
+nasdaq100,5,all days,4234,MAE-vol,ZHawkes,16,0.0,0.0005
+nasdaq100,5,all days,4234,MAE-vol,Quadratic rough Heston,21,0.0,0.0
+nasdaq100,5,all days,4234,MAE-vol,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,5,all days,4234,MAE-vol,LHAR,17,0.0,0.0005
+nasdaq100,5,all days,4234,MAE-vol,GJR-GARCH,12,0.0,0.0005
+nasdaq100,5,all days,4234,MAE-vol,EGARCH,7,0.0665,0.297
+nasdaq100,5,all days,4234,MAE-vol,APARCH,8,0.0,0.004
+nasdaq100,5,all days,4234,MAE-vol,past 5-day vol (naive),18,0.0,0.0005
+nasdaq100,5,to 2012,750,QLIKE,ELM split,6,0.5225,0.669
+nasdaq100,5,to 2012,750,QLIKE,ELM rank 1,4,0.738,0.669
+nasdaq100,5,to 2012,750,QLIKE,ELM late combination,5,0.0285,0.669
+nasdaq100,5,to 2012,750,QLIKE,GL direct,2,0.9715,0.941
+nasdaq100,5,to 2012,750,QLIKE,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,5,to 2012,750,QLIKE,GJR recalibrated,9,0.0255,0.2795
+nasdaq100,5,to 2012,750,QLIKE,HAR,16,0.0,0.0685
+nasdaq100,5,to 2012,750,QLIKE,log-HAR,13,0.0005,0.0795
+nasdaq100,5,to 2012,750,QLIKE,GL activity only,11,0.001,0.089
+nasdaq100,5,to 2012,750,QLIKE,GL 4-factor,3,0.9715,0.9195
+nasdaq100,5,to 2012,750,QLIKE,ARCH(1000),14,0.0085,0.144
+nasdaq100,5,to 2012,750,QLIKE,ARCH-TSPL,12,0.0,0.0795
+nasdaq100,5,to 2012,750,QLIKE,QARCH,10,0.5955,0.669
+nasdaq100,5,to 2012,750,QLIKE,ZHawkes,17,0.0045,0.033
+nasdaq100,5,to 2012,750,QLIKE,Quadratic rough Heston,18,0.0,0.005
+nasdaq100,5,to 2012,750,QLIKE,Threshold EWMA Heston,19,0.0,0.0045
+nasdaq100,5,to 2012,750,QLIKE,LHAR,20,0.0025,0.0045
+nasdaq100,5,to 2012,750,QLIKE,GJR-GARCH,8,0.078,0.487
+nasdaq100,5,to 2012,750,QLIKE,EGARCH,15,0.078,0.2795
+nasdaq100,5,to 2012,750,QLIKE,APARCH,7,0.0675,0.6035
+nasdaq100,5,to 2012,750,QLIKE,past 5-day vol (naive),21,0.0085,0.005
+nasdaq100,5,to 2012,750,MSE-var,ELM split,2,0.99,0.99
+nasdaq100,5,to 2012,750,MSE-var,ELM rank 1,4,0.892,0.932
+nasdaq100,5,to 2012,750,MSE-var,ELM late combination,6,0.62,0.932
+nasdaq100,5,to 2012,750,MSE-var,GL direct,3,0.892,0.962
+nasdaq100,5,to 2012,750,MSE-var,Fall only PDV-GL,5,0.883,0.932
+nasdaq100,5,to 2012,750,MSE-var,GJR recalibrated,12,0.224,0.3905
+nasdaq100,5,to 2012,750,MSE-var,HAR,16,0.0785,0.2015
+nasdaq100,5,to 2012,750,MSE-var,log-HAR,17,0.1565,0.2705
+nasdaq100,5,to 2012,750,MSE-var,GL activity only,10,0.1105,0.3905
+nasdaq100,5,to 2012,750,MSE-var,GL 4-factor,1,1.0,1.0
+nasdaq100,5,to 2012,750,MSE-var,ARCH(1000),15,0.0985,0.3905
+nasdaq100,5,to 2012,750,MSE-var,ARCH-TSPL,11,0.0785,0.3905
+nasdaq100,5,to 2012,750,MSE-var,QARCH,7,0.892,0.932
+nasdaq100,5,to 2012,750,MSE-var,ZHawkes,14,0.0955,0.3905
+nasdaq100,5,to 2012,750,MSE-var,Quadratic rough Heston,20,0.001,0.055
+nasdaq100,5,to 2012,750,MSE-var,Threshold EWMA Heston,19,0.0,0.021
+nasdaq100,5,to 2012,750,MSE-var,LHAR,18,0.0785,0.309
+nasdaq100,5,to 2012,750,MSE-var,GJR-GARCH,9,0.254,0.3905
+nasdaq100,5,to 2012,750,MSE-var,EGARCH,13,0.164,0.3905
+nasdaq100,5,to 2012,750,MSE-var,APARCH,8,0.224,0.3905
+nasdaq100,5,to 2012,750,MSE-var,past 5-day vol (naive),21,0.375,0.3905
+nasdaq100,5,to 2012,750,MSE-vol,ELM split,4,0.737,0.6495
+nasdaq100,5,to 2012,750,MSE-vol,ELM rank 1,5,0.569,0.5465
+nasdaq100,5,to 2012,750,MSE-vol,ELM late combination,6,0.0095,0.3135
+nasdaq100,5,to 2012,750,MSE-vol,GL direct,3,0.737,0.6615
+nasdaq100,5,to 2012,750,MSE-vol,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,5,to 2012,750,MSE-vol,GJR recalibrated,11,0.0095,0.0405
+nasdaq100,5,to 2012,750,MSE-vol,HAR,17,0.0,0.001
+nasdaq100,5,to 2012,750,MSE-vol,log-HAR,14,0.0035,0.0405
+nasdaq100,5,to 2012,750,MSE-vol,GL activity only,12,0.001,0.0405
+nasdaq100,5,to 2012,750,MSE-vol,GL 4-factor,2,0.879,0.879
+nasdaq100,5,to 2012,750,MSE-vol,ARCH(1000),15,0.0015,0.0405
+nasdaq100,5,to 2012,750,MSE-vol,ARCH-TSPL,13,0.0,0.0335
+nasdaq100,5,to 2012,750,MSE-vol,QARCH,7,0.569,0.5465
+nasdaq100,5,to 2012,750,MSE-vol,ZHawkes,16,0.0025,0.0405
+nasdaq100,5,to 2012,750,MSE-vol,Quadratic rough Heston,21,0.0,0.0
+nasdaq100,5,to 2012,750,MSE-vol,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,5,to 2012,750,MSE-vol,LHAR,18,0.001,0.032
+nasdaq100,5,to 2012,750,MSE-vol,GJR-GARCH,10,0.012,0.0405
+nasdaq100,5,to 2012,750,MSE-vol,EGARCH,9,0.049,0.312
+nasdaq100,5,to 2012,750,MSE-vol,APARCH,8,0.012,0.158
+nasdaq100,5,to 2012,750,MSE-vol,past 5-day vol (naive),19,0.005,0.0405
+nasdaq100,5,to 2012,750,MAE-vol,ELM split,5,0.16,0.573
+nasdaq100,5,to 2012,750,MAE-vol,ELM rank 1,4,0.1175,0.573
+nasdaq100,5,to 2012,750,MAE-vol,ELM late combination,7,0.0575,0.573
+nasdaq100,5,to 2012,750,MAE-vol,GL direct,3,0.1175,0.573
+nasdaq100,5,to 2012,750,MAE-vol,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,5,to 2012,750,MAE-vol,GJR recalibrated,11,0.0095,0.1105
+nasdaq100,5,to 2012,750,MAE-vol,HAR,18,0.0,0.0005
+nasdaq100,5,to 2012,750,MAE-vol,log-HAR,13,0.0005,0.1105
+nasdaq100,5,to 2012,750,MAE-vol,GL activity only,12,0.0,0.1105
+nasdaq100,5,to 2012,750,MAE-vol,GL 4-factor,2,0.1175,0.573
+nasdaq100,5,to 2012,750,MAE-vol,ARCH(1000),15,0.002,0.1105
+nasdaq100,5,to 2012,750,MAE-vol,ARCH-TSPL,14,0.0,0.0495
+nasdaq100,5,to 2012,750,MAE-vol,QARCH,9,0.1175,0.573
+nasdaq100,5,to 2012,750,MAE-vol,ZHawkes,16,0.005,0.1105
+nasdaq100,5,to 2012,750,MAE-vol,Quadratic rough Heston,21,0.0,0.0
+nasdaq100,5,to 2012,750,MAE-vol,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,5,to 2012,750,MAE-vol,LHAR,19,0.0005,0.022
+nasdaq100,5,to 2012,750,MAE-vol,GJR-GARCH,10,0.0095,0.1105
+nasdaq100,5,to 2012,750,MAE-vol,EGARCH,8,0.1175,0.573
+nasdaq100,5,to 2012,750,MAE-vol,APARCH,6,0.064,0.573
+nasdaq100,5,to 2012,750,MAE-vol,past 5-day vol (naive),17,0.003,0.1105
+nasdaq100,5,2013 on,3484,QLIKE,ELM split,4,0.7855,0.8005
+nasdaq100,5,2013 on,3484,QLIKE,ELM rank 1,6,0.7855,0.5865
+nasdaq100,5,2013 on,3484,QLIKE,ELM late combination,5,0.7855,0.5875
+nasdaq100,5,2013 on,3484,QLIKE,GL direct,3,0.303,0.8005
+nasdaq100,5,2013 on,3484,QLIKE,Fall only PDV-GL,2,0.934,0.934
+nasdaq100,5,2013 on,3484,QLIKE,GJR recalibrated,9,0.01,0.064
+nasdaq100,5,2013 on,3484,QLIKE,HAR,13,0.0,0.064
+nasdaq100,5,2013 on,3484,QLIKE,log-HAR,12,0.0005,0.064
+nasdaq100,5,2013 on,3484,QLIKE,GL activity only,10,0.0005,0.064
+nasdaq100,5,2013 on,3484,QLIKE,GL 4-factor,1,1.0,1.0
+nasdaq100,5,2013 on,3484,QLIKE,ARCH(1000),15,0.0,0.064
+nasdaq100,5,2013 on,3484,QLIKE,ARCH-TSPL,11,0.0005,0.064
+nasdaq100,5,2013 on,3484,QLIKE,QARCH,19,0.0315,0.064
+nasdaq100,5,2013 on,3484,QLIKE,ZHawkes,14,0.0005,0.064
+nasdaq100,5,2013 on,3484,QLIKE,Quadratic rough Heston,17,0.0,0.0005
+nasdaq100,5,2013 on,3484,QLIKE,Threshold EWMA Heston,18,0.0,0.0
+nasdaq100,5,2013 on,3484,QLIKE,LHAR,20,0.0,0.0
+nasdaq100,5,2013 on,3484,QLIKE,GJR-GARCH,8,0.0265,0.064
+nasdaq100,5,2013 on,3484,QLIKE,EGARCH,16,0.0005,0.064
+nasdaq100,5,2013 on,3484,QLIKE,APARCH,7,0.228,0.064
+nasdaq100,5,2013 on,3484,QLIKE,past 5-day vol (naive),21,0.0,0.0
+nasdaq100,5,2013 on,3484,MSE-var,ELM split,2,0.53,0.626
+nasdaq100,5,2013 on,3484,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,5,2013 on,3484,MSE-var,ELM late combination,3,0.45,0.626
+nasdaq100,5,2013 on,3484,MSE-var,GL direct,6,0.3895,0.626
+nasdaq100,5,2013 on,3484,MSE-var,Fall only PDV-GL,4,0.3895,0.626
+nasdaq100,5,2013 on,3484,MSE-var,GJR recalibrated,13,0.3895,0.605
+nasdaq100,5,2013 on,3484,MSE-var,HAR,18,0.189,0.2845
+nasdaq100,5,2013 on,3484,MSE-var,log-HAR,16,0.179,0.4045
+nasdaq100,5,2013 on,3484,MSE-var,GL activity only,14,0.143,0.5755
+nasdaq100,5,2013 on,3484,MSE-var,GL 4-factor,5,0.3895,0.626
+nasdaq100,5,2013 on,3484,MSE-var,ARCH(1000),17,0.1305,0.4045
+nasdaq100,5,2013 on,3484,MSE-var,ARCH-TSPL,15,0.164,0.5755
+nasdaq100,5,2013 on,3484,MSE-var,QARCH,7,0.2945,0.626
+nasdaq100,5,2013 on,3484,MSE-var,ZHawkes,12,0.2065,0.586
+nasdaq100,5,2013 on,3484,MSE-var,Quadratic rough Heston,19,0.3895,0.626
+nasdaq100,5,2013 on,3484,MSE-var,Threshold EWMA Heston,20,0.2065,0.5755
+nasdaq100,5,2013 on,3484,MSE-var,LHAR,10,0.143,0.626
+nasdaq100,5,2013 on,3484,MSE-var,GJR-GARCH,11,0.3895,0.626
+nasdaq100,5,2013 on,3484,MSE-var,EGARCH,8,0.2965,0.626
+nasdaq100,5,2013 on,3484,MSE-var,APARCH,9,0.3895,0.626
+nasdaq100,5,2013 on,3484,MSE-var,past 5-day vol (naive),21,0.3895,0.5755
+nasdaq100,5,2013 on,3484,MSE-vol,ELM split,1,1.0,1.0
+nasdaq100,5,2013 on,3484,MSE-vol,ELM rank 1,3,0.633,0.5845
+nasdaq100,5,2013 on,3484,MSE-vol,ELM late combination,2,0.787,0.787
+nasdaq100,5,2013 on,3484,MSE-vol,GL direct,6,0.324,0.2725
+nasdaq100,5,2013 on,3484,MSE-vol,Fall only PDV-GL,4,0.633,0.5845
+nasdaq100,5,2013 on,3484,MSE-vol,GJR recalibrated,11,0.006,0.0105
+nasdaq100,5,2013 on,3484,MSE-vol,HAR,18,0.0,0.0
+nasdaq100,5,2013 on,3484,MSE-vol,log-HAR,16,0.0,0.004
+nasdaq100,5,2013 on,3484,MSE-vol,GL activity only,12,0.001,0.0105
+nasdaq100,5,2013 on,3484,MSE-vol,GL 4-factor,5,0.512,0.3255
+nasdaq100,5,2013 on,3484,MSE-vol,ARCH(1000),17,0.0005,0.0105
+nasdaq100,5,2013 on,3484,MSE-vol,ARCH-TSPL,14,0.0,0.0105
+nasdaq100,5,2013 on,3484,MSE-vol,QARCH,9,0.007,0.0105
+nasdaq100,5,2013 on,3484,MSE-vol,ZHawkes,13,0.0005,0.0105
+nasdaq100,5,2013 on,3484,MSE-vol,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,5,2013 on,3484,MSE-vol,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,5,2013 on,3484,MSE-vol,LHAR,15,0.0,0.0105
+nasdaq100,5,2013 on,3484,MSE-vol,GJR-GARCH,10,0.006,0.0105
+nasdaq100,5,2013 on,3484,MSE-vol,EGARCH,8,0.0205,0.0135
+nasdaq100,5,2013 on,3484,MSE-vol,APARCH,7,0.024,0.0135
+nasdaq100,5,2013 on,3484,MSE-vol,past 5-day vol (naive),19,0.006,0.0105
+nasdaq100,5,2013 on,3484,MAE-vol,ELM split,3,0.4455,0.649
+nasdaq100,5,2013 on,3484,MAE-vol,ELM rank 1,6,0.0,0.263
+nasdaq100,5,2013 on,3484,MAE-vol,ELM late combination,2,0.958,0.958
+nasdaq100,5,2013 on,3484,MAE-vol,GL direct,4,0.2185,0.649
+nasdaq100,5,2013 on,3484,MAE-vol,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,5,2013 on,3484,MAE-vol,GJR recalibrated,11,0.0,0.0015
+nasdaq100,5,2013 on,3484,MAE-vol,HAR,19,0.0,0.0
+nasdaq100,5,2013 on,3484,MAE-vol,log-HAR,15,0.0,0.0
+nasdaq100,5,2013 on,3484,MAE-vol,GL activity only,10,0.0,0.0015
+nasdaq100,5,2013 on,3484,MAE-vol,GL 4-factor,5,0.148,0.5935
+nasdaq100,5,2013 on,3484,MAE-vol,ARCH(1000),13,0.0,0.0015
+nasdaq100,5,2013 on,3484,MAE-vol,ARCH-TSPL,16,0.0,0.0
+nasdaq100,5,2013 on,3484,MAE-vol,QARCH,9,0.0015,0.018
+nasdaq100,5,2013 on,3484,MAE-vol,ZHawkes,17,0.0,0.001
+nasdaq100,5,2013 on,3484,MAE-vol,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,5,2013 on,3484,MAE-vol,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,5,2013 on,3484,MAE-vol,LHAR,14,0.0,0.0015
+nasdaq100,5,2013 on,3484,MAE-vol,GJR-GARCH,12,0.0,0.001
+nasdaq100,5,2013 on,3484,MAE-vol,EGARCH,7,0.2485,0.4325
+nasdaq100,5,2013 on,3484,MAE-vol,APARCH,8,0.0,0.0025
+nasdaq100,5,2013 on,3484,MAE-vol,past 5-day vol (naive),18,0.0,0.0015
+nasdaq100,5,vol index >= 30,489,QLIKE,ELM split,2,0.9,0.96
+nasdaq100,5,vol index >= 30,489,QLIKE,ELM rank 1,4,0.9,0.96
+nasdaq100,5,vol index >= 30,489,QLIKE,ELM late combination,6,0.566,0.843
+nasdaq100,5,vol index >= 30,489,QLIKE,GL direct,5,0.571,0.843
+nasdaq100,5,vol index >= 30,489,QLIKE,Fall only PDV-GL,3,0.674,0.96
+nasdaq100,5,vol index >= 30,489,QLIKE,GJR recalibrated,9,0.232,0.8245
+nasdaq100,5,vol index >= 30,489,QLIKE,HAR,11,0.2405,0.8245
+nasdaq100,5,vol index >= 30,489,QLIKE,log-HAR,14,0.238,0.8245
+nasdaq100,5,vol index >= 30,489,QLIKE,GL activity only,13,0.366,0.8245
+nasdaq100,5,vol index >= 30,489,QLIKE,GL 4-factor,1,1.0,1.0
+nasdaq100,5,vol index >= 30,489,QLIKE,ARCH(1000),16,0.075,0.81
+nasdaq100,5,vol index >= 30,489,QLIKE,ARCH-TSPL,15,0.365,0.8245
+nasdaq100,5,vol index >= 30,489,QLIKE,QARCH,21,0.674,0.81
+nasdaq100,5,vol index >= 30,489,QLIKE,ZHawkes,12,0.674,0.843
+nasdaq100,5,vol index >= 30,489,QLIKE,Quadratic rough Heston,18,0.674,0.8245
+nasdaq100,5,vol index >= 30,489,QLIKE,Threshold EWMA Heston,20,0.2405,0.695
+nasdaq100,5,vol index >= 30,489,QLIKE,LHAR,19,0.637,0.8245
+nasdaq100,5,vol index >= 30,489,QLIKE,GJR-GARCH,7,0.564,0.843
+nasdaq100,5,vol index >= 30,489,QLIKE,EGARCH,10,0.1345,0.8245
+nasdaq100,5,vol index >= 30,489,QLIKE,APARCH,8,0.1465,0.8245
+nasdaq100,5,vol index >= 30,489,QLIKE,past 5-day vol (naive),17,0.246,0.81
+nasdaq100,5,vol index >= 30,489,MSE-var,ELM split,2,0.4835,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,5,vol index >= 30,489,MSE-var,ELM late combination,3,0.4425,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,GL direct,6,0.4335,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,Fall only PDV-GL,4,0.4335,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,GJR recalibrated,13,0.4335,0.702
+nasdaq100,5,vol index >= 30,489,MSE-var,HAR,18,0.325,0.4295
+nasdaq100,5,vol index >= 30,489,MSE-var,log-HAR,17,0.3005,0.6255
+nasdaq100,5,vol index >= 30,489,MSE-var,GL activity only,14,0.2285,0.6325
+nasdaq100,5,vol index >= 30,489,MSE-var,GL 4-factor,5,0.4335,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,ARCH(1000),16,0.2285,0.6325
+nasdaq100,5,vol index >= 30,489,MSE-var,ARCH-TSPL,15,0.241,0.6325
+nasdaq100,5,vol index >= 30,489,MSE-var,QARCH,7,0.4335,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,ZHawkes,11,0.4335,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,Quadratic rough Heston,19,0.4425,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,Threshold EWMA Heston,20,0.1435,0.702
+nasdaq100,5,vol index >= 30,489,MSE-var,LHAR,9,0.3315,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,GJR-GARCH,12,0.4335,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,EGARCH,8,0.4335,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,APARCH,10,0.4335,0.763
+nasdaq100,5,vol index >= 30,489,MSE-var,past 5-day vol (naive),21,0.4335,0.6325
+nasdaq100,5,vol index >= 30,489,MSE-vol,ELM split,2,0.847,0.847
+nasdaq100,5,vol index >= 30,489,MSE-vol,ELM rank 1,1,1.0,1.0
+nasdaq100,5,vol index >= 30,489,MSE-vol,ELM late combination,3,0.6825,0.7395
+nasdaq100,5,vol index >= 30,489,MSE-vol,GL direct,6,0.326,0.7395
+nasdaq100,5,vol index >= 30,489,MSE-vol,Fall only PDV-GL,4,0.326,0.7395
+nasdaq100,5,vol index >= 30,489,MSE-vol,GJR recalibrated,13,0.264,0.6875
+nasdaq100,5,vol index >= 30,489,MSE-vol,HAR,17,0.264,0.3985
+nasdaq100,5,vol index >= 30,489,MSE-vol,log-HAR,18,0.1645,0.3415
+nasdaq100,5,vol index >= 30,489,MSE-vol,GL activity only,15,0.1385,0.396
+nasdaq100,5,vol index >= 30,489,MSE-vol,GL 4-factor,5,0.326,0.7395
+nasdaq100,5,vol index >= 30,489,MSE-vol,ARCH(1000),19,0.0765,0.192
+nasdaq100,5,vol index >= 30,489,MSE-vol,ARCH-TSPL,16,0.1645,0.396
+nasdaq100,5,vol index >= 30,489,MSE-vol,QARCH,9,0.264,0.722
+nasdaq100,5,vol index >= 30,489,MSE-vol,ZHawkes,11,0.326,0.7105
+nasdaq100,5,vol index >= 30,489,MSE-vol,Quadratic rough Heston,14,0.52,0.7395
+nasdaq100,5,vol index >= 30,489,MSE-vol,Threshold EWMA Heston,20,0.0845,0.6875
+nasdaq100,5,vol index >= 30,489,MSE-vol,LHAR,12,0.081,0.6875
+nasdaq100,5,vol index >= 30,489,MSE-vol,GJR-GARCH,10,0.326,0.7105
+nasdaq100,5,vol index >= 30,489,MSE-vol,EGARCH,8,0.1645,0.722
+nasdaq100,5,vol index >= 30,489,MSE-vol,APARCH,7,0.326,0.7395
+nasdaq100,5,vol index >= 30,489,MSE-vol,past 5-day vol (naive),21,0.264,0.3985
+nasdaq100,5,vol index >= 30,489,MAE-vol,ELM split,2,0.7455,0.7455
+nasdaq100,5,vol index >= 30,489,MAE-vol,ELM rank 1,3,0.418,0.4865
+nasdaq100,5,vol index >= 30,489,MAE-vol,ELM late combination,1,1.0,1.0
+nasdaq100,5,vol index >= 30,489,MAE-vol,GL direct,7,0.297,0.4865
+nasdaq100,5,vol index >= 30,489,MAE-vol,Fall only PDV-GL,4,0.297,0.4865
+nasdaq100,5,vol index >= 30,489,MAE-vol,GJR recalibrated,17,0.1785,0.231
+nasdaq100,5,vol index >= 30,489,MAE-vol,HAR,14,0.218,0.231
+nasdaq100,5,vol index >= 30,489,MAE-vol,log-HAR,19,0.06,0.1495
+nasdaq100,5,vol index >= 30,489,MAE-vol,GL activity only,18,0.079,0.1495
+nasdaq100,5,vol index >= 30,489,MAE-vol,GL 4-factor,6,0.297,0.4865
+nasdaq100,5,vol index >= 30,489,MAE-vol,ARCH(1000),16,0.079,0.231
+nasdaq100,5,vol index >= 30,489,MAE-vol,ARCH-TSPL,15,0.127,0.231
+nasdaq100,5,vol index >= 30,489,MAE-vol,QARCH,9,0.297,0.4865
+nasdaq100,5,vol index >= 30,489,MAE-vol,ZHawkes,10,0.297,0.4865
+nasdaq100,5,vol index >= 30,489,MAE-vol,Quadratic rough Heston,5,0.418,0.4865
+nasdaq100,5,vol index >= 30,489,MAE-vol,Threshold EWMA Heston,12,0.0895,0.4865
+nasdaq100,5,vol index >= 30,489,MAE-vol,LHAR,20,0.0075,0.1495
+nasdaq100,5,vol index >= 30,489,MAE-vol,GJR-GARCH,13,0.216,0.231
+nasdaq100,5,vol index >= 30,489,MAE-vol,EGARCH,11,0.079,0.231
+nasdaq100,5,vol index >= 30,489,MAE-vol,APARCH,8,0.2815,0.4865
+nasdaq100,5,vol index >= 30,489,MAE-vol,past 5-day vol (naive),21,0.0215,0.1495
+nasdaq100,5,vol index < 15,559,QLIKE,ELM split,9,0.0455,0.437
+nasdaq100,5,vol index < 15,559,QLIKE,ELM rank 1,10,0.0,0.437
+nasdaq100,5,vol index < 15,559,QLIKE,ELM late combination,8,0.0595,0.437
+nasdaq100,5,vol index < 15,559,QLIKE,GL direct,3,0.219,0.684
+nasdaq100,5,vol index < 15,559,QLIKE,Fall only PDV-GL,2,0.8345,0.738
+nasdaq100,5,vol index < 15,559,QLIKE,GJR recalibrated,12,0.001,0.1605
+nasdaq100,5,vol index < 15,559,QLIKE,HAR,17,0.0,0.005
+nasdaq100,5,vol index < 15,559,QLIKE,log-HAR,11,0.027,0.33
+nasdaq100,5,vol index < 15,559,QLIKE,GL activity only,5,0.0,0.437
+nasdaq100,5,vol index < 15,559,QLIKE,GL 4-factor,1,1.0,1.0
+nasdaq100,5,vol index < 15,559,QLIKE,ARCH(1000),6,0.0195,0.437
+nasdaq100,5,vol index < 15,559,QLIKE,ARCH-TSPL,13,0.0,0.1225
+nasdaq100,5,vol index < 15,559,QLIKE,QARCH,4,0.8345,0.684
+nasdaq100,5,vol index < 15,559,QLIKE,ZHawkes,16,0.0,0.027
+nasdaq100,5,vol index < 15,559,QLIKE,Quadratic rough Heston,19,0.0,0.0
+nasdaq100,5,vol index < 15,559,QLIKE,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,5,vol index < 15,559,QLIKE,LHAR,18,0.0,0.002
+nasdaq100,5,vol index < 15,559,QLIKE,GJR-GARCH,14,0.0,0.053
+nasdaq100,5,vol index < 15,559,QLIKE,EGARCH,15,0.1555,0.437
+nasdaq100,5,vol index < 15,559,QLIKE,APARCH,7,0.017,0.437
+nasdaq100,5,vol index < 15,559,QLIKE,past 5-day vol (naive),21,0.0135,0.005
+nasdaq100,5,vol index < 15,559,MSE-var,ELM split,11,0.0,0.068
+nasdaq100,5,vol index < 15,559,MSE-var,ELM rank 1,13,0.0,0.0135
+nasdaq100,5,vol index < 15,559,MSE-var,ELM late combination,9,0.0,0.119
+nasdaq100,5,vol index < 15,559,MSE-var,GL direct,3,0.2585,0.8475
+nasdaq100,5,vol index < 15,559,MSE-var,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,5,vol index < 15,559,MSE-var,GJR recalibrated,15,0.0,0.0005
+nasdaq100,5,vol index < 15,559,MSE-var,HAR,19,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-var,log-HAR,14,0.0,0.0135
+nasdaq100,5,vol index < 15,559,MSE-var,GL activity only,6,0.0,0.119
+nasdaq100,5,vol index < 15,559,MSE-var,GL 4-factor,2,0.8035,0.8475
+nasdaq100,5,vol index < 15,559,MSE-var,ARCH(1000),7,0.002,0.119
+nasdaq100,5,vol index < 15,559,MSE-var,ARCH-TSPL,16,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-var,QARCH,4,0.8035,0.8475
+nasdaq100,5,vol index < 15,559,MSE-var,ZHawkes,18,0.0,0.0005
+nasdaq100,5,vol index < 15,559,MSE-var,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-var,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-var,LHAR,8,0.043,0.119
+nasdaq100,5,vol index < 15,559,MSE-var,GJR-GARCH,17,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-var,EGARCH,5,0.2135,0.2785
+nasdaq100,5,vol index < 15,559,MSE-var,APARCH,10,0.0,0.0585
+nasdaq100,5,vol index < 15,559,MSE-var,past 5-day vol (naive),12,0.0165,0.119
+nasdaq100,5,vol index < 15,559,MSE-vol,ELM split,12,0.0,0.0035
+nasdaq100,5,vol index < 15,559,MSE-vol,ELM rank 1,14,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-vol,ELM late combination,11,0.0,0.0035
+nasdaq100,5,vol index < 15,559,MSE-vol,GL direct,4,0.4995,0.762
+nasdaq100,5,vol index < 15,559,MSE-vol,Fall only PDV-GL,2,0.912,0.903
+nasdaq100,5,vol index < 15,559,MSE-vol,GJR recalibrated,15,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-vol,HAR,19,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-vol,log-HAR,13,0.0,0.0035
+nasdaq100,5,vol index < 15,559,MSE-vol,GL activity only,8,0.0,0.0395
+nasdaq100,5,vol index < 15,559,MSE-vol,GL 4-factor,3,0.912,0.903
+nasdaq100,5,vol index < 15,559,MSE-vol,ARCH(1000),7,0.0015,0.0395
+nasdaq100,5,vol index < 15,559,MSE-vol,ARCH-TSPL,16,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-vol,QARCH,1,1.0,1.0
+nasdaq100,5,vol index < 15,559,MSE-vol,ZHawkes,18,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-vol,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-vol,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-vol,LHAR,6,0.4995,0.2825
+nasdaq100,5,vol index < 15,559,MSE-vol,GJR-GARCH,17,0.0,0.0
+nasdaq100,5,vol index < 15,559,MSE-vol,EGARCH,5,0.912,0.903
+nasdaq100,5,vol index < 15,559,MSE-vol,APARCH,9,0.0,0.0035
+nasdaq100,5,vol index < 15,559,MSE-vol,past 5-day vol (naive),10,0.0365,0.0395
+nasdaq100,5,vol index < 15,559,MAE-vol,ELM split,13,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,ELM rank 1,14,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,ELM late combination,12,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,GL direct,6,0.1745,0.105
+nasdaq100,5,vol index < 15,559,MAE-vol,Fall only PDV-GL,4,0.1945,0.122
+nasdaq100,5,vol index < 15,559,MAE-vol,GJR recalibrated,15,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,HAR,19,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,log-HAR,10,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,GL activity only,9,0.0,0.0005
+nasdaq100,5,vol index < 15,559,MAE-vol,GL 4-factor,5,0.1945,0.105
+nasdaq100,5,vol index < 15,559,MAE-vol,ARCH(1000),8,0.0005,0.0005
+nasdaq100,5,vol index < 15,559,MAE-vol,ARCH-TSPL,16,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,QARCH,1,1.0,1.0
+nasdaq100,5,vol index < 15,559,MAE-vol,ZHawkes,18,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,LHAR,3,0.9985,0.995
+nasdaq100,5,vol index < 15,559,MAE-vol,GJR-GARCH,17,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,EGARCH,2,0.9985,0.995
+nasdaq100,5,vol index < 15,559,MAE-vol,APARCH,11,0.0,0.0
+nasdaq100,5,vol index < 15,559,MAE-vol,past 5-day vol (naive),7,0.118,0.105
+nasdaq100,5,2020-2022,756,QLIKE,ELM split,2,0.9975,0.9955
+nasdaq100,5,2020-2022,756,QLIKE,ELM rank 1,3,0.9975,0.9955
+nasdaq100,5,2020-2022,756,QLIKE,ELM late combination,9,0.823,0.982
+nasdaq100,5,2020-2022,756,QLIKE,GL direct,5,0.798,0.982
+nasdaq100,5,2020-2022,756,QLIKE,Fall only PDV-GL,4,0.9535,0.982
+nasdaq100,5,2020-2022,756,QLIKE,GJR recalibrated,7,0.823,0.982
+nasdaq100,5,2020-2022,756,QLIKE,HAR,11,0.9535,0.982
+nasdaq100,5,2020-2022,756,QLIKE,log-HAR,10,0.9535,0.982
+nasdaq100,5,2020-2022,756,QLIKE,GL activity only,12,0.689,0.8215
+nasdaq100,5,2020-2022,756,QLIKE,GL 4-factor,1,1.0,1.0
+nasdaq100,5,2020-2022,756,QLIKE,ARCH(1000),16,0.05,0.4125
+nasdaq100,5,2020-2022,756,QLIKE,ARCH-TSPL,13,0.7245,0.7475
+nasdaq100,5,2020-2022,756,QLIKE,QARCH,21,0.6055,0.4125
+nasdaq100,5,2020-2022,756,QLIKE,ZHawkes,14,0.795,0.7125
+nasdaq100,5,2020-2022,756,QLIKE,Quadratic rough Heston,17,0.777,0.6825
+nasdaq100,5,2020-2022,756,QLIKE,Threshold EWMA Heston,18,0.275,0.4125
+nasdaq100,5,2020-2022,756,QLIKE,LHAR,20,0.05,0.0345
+nasdaq100,5,2020-2022,756,QLIKE,GJR-GARCH,6,0.9685,0.982
+nasdaq100,5,2020-2022,756,QLIKE,EGARCH,15,0.345,0.6825
+nasdaq100,5,2020-2022,756,QLIKE,APARCH,8,0.6265,0.9785
+nasdaq100,5,2020-2022,756,QLIKE,past 5-day vol (naive),19,0.0065,0.0165
+nasdaq100,5,2020-2022,756,MSE-var,ELM split,2,0.62,0.764
+nasdaq100,5,2020-2022,756,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,5,2020-2022,756,MSE-var,ELM late combination,3,0.62,0.764
+nasdaq100,5,2020-2022,756,MSE-var,GL direct,6,0.5405,0.764
+nasdaq100,5,2020-2022,756,MSE-var,Fall only PDV-GL,4,0.5405,0.764
+nasdaq100,5,2020-2022,756,MSE-var,GJR recalibrated,15,0.5405,0.764
+nasdaq100,5,2020-2022,756,MSE-var,HAR,18,0.5315,0.74
+nasdaq100,5,2020-2022,756,MSE-var,log-HAR,16,0.514,0.7485
+nasdaq100,5,2020-2022,756,MSE-var,GL activity only,12,0.405,0.764
+nasdaq100,5,2020-2022,756,MSE-var,GL 4-factor,5,0.5405,0.764
+nasdaq100,5,2020-2022,756,MSE-var,ARCH(1000),17,0.3125,0.7485
+nasdaq100,5,2020-2022,756,MSE-var,ARCH-TSPL,14,0.41,0.764
+nasdaq100,5,2020-2022,756,MSE-var,QARCH,7,0.5345,0.764
+nasdaq100,5,2020-2022,756,MSE-var,ZHawkes,11,0.514,0.764
+nasdaq100,5,2020-2022,756,MSE-var,Quadratic rough Heston,19,0.5405,0.764
+nasdaq100,5,2020-2022,756,MSE-var,Threshold EWMA Heston,20,0.1495,0.7485
+nasdaq100,5,2020-2022,756,MSE-var,LHAR,9,0.514,0.764
+nasdaq100,5,2020-2022,756,MSE-var,GJR-GARCH,13,0.5405,0.764
+nasdaq100,5,2020-2022,756,MSE-var,EGARCH,8,0.5405,0.764
+nasdaq100,5,2020-2022,756,MSE-var,APARCH,10,0.5405,0.764
+nasdaq100,5,2020-2022,756,MSE-var,past 5-day vol (naive),21,0.62,0.764
+nasdaq100,5,2020-2022,756,MSE-vol,ELM split,3,0.4785,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,ELM rank 1,1,1.0,1.0
+nasdaq100,5,2020-2022,756,MSE-vol,ELM late combination,2,0.5785,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,GL direct,7,0.3435,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,Fall only PDV-GL,4,0.3435,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,GJR recalibrated,11,0.3435,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,HAR,13,0.3435,0.6315
+nasdaq100,5,2020-2022,756,MSE-vol,log-HAR,15,0.191,0.6315
+nasdaq100,5,2020-2022,756,MSE-vol,GL activity only,14,0.103,0.5235
+nasdaq100,5,2020-2022,756,MSE-vol,GL 4-factor,6,0.3435,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,ARCH(1000),20,0.0285,0.0955
+nasdaq100,5,2020-2022,756,MSE-vol,ARCH-TSPL,17,0.122,0.4205
+nasdaq100,5,2020-2022,756,MSE-vol,QARCH,9,0.191,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,ZHawkes,16,0.15,0.6315
+nasdaq100,5,2020-2022,756,MSE-vol,Quadratic rough Heston,18,0.3435,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,Threshold EWMA Heston,21,0.1025,0.6315
+nasdaq100,5,2020-2022,756,MSE-vol,LHAR,12,0.0775,0.6315
+nasdaq100,5,2020-2022,756,MSE-vol,GJR-GARCH,10,0.3435,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,EGARCH,8,0.22,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,APARCH,5,0.3435,0.6645
+nasdaq100,5,2020-2022,756,MSE-vol,past 5-day vol (naive),19,0.3435,0.6315
+nasdaq100,5,2020-2022,756,MAE-vol,ELM split,3,0.338,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,ELM rank 1,2,0.338,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,ELM late combination,1,1.0,1.0
+nasdaq100,5,2020-2022,756,MAE-vol,GL direct,7,0.338,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,Fall only PDV-GL,4,0.338,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,GJR recalibrated,11,0.147,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,HAR,13,0.138,0.297
+nasdaq100,5,2020-2022,756,MAE-vol,log-HAR,15,0.0485,0.282
+nasdaq100,5,2020-2022,756,MAE-vol,GL activity only,16,0.0085,0.173
+nasdaq100,5,2020-2022,756,MAE-vol,GL 4-factor,6,0.338,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,ARCH(1000),21,0.005,0.055
+nasdaq100,5,2020-2022,756,MAE-vol,ARCH-TSPL,18,0.005,0.1145
+nasdaq100,5,2020-2022,756,MAE-vol,QARCH,8,0.338,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,ZHawkes,19,0.011,0.162
+nasdaq100,5,2020-2022,756,MAE-vol,Quadratic rough Heston,14,0.13,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,Threshold EWMA Heston,20,0.037,0.282
+nasdaq100,5,2020-2022,756,MAE-vol,LHAR,12,0.058,0.297
+nasdaq100,5,2020-2022,756,MAE-vol,GJR-GARCH,10,0.1905,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,EGARCH,9,0.273,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,APARCH,5,0.338,0.3125
+nasdaq100,5,2020-2022,756,MAE-vol,past 5-day vol (naive),17,0.13,0.3125
+nasdaq100,21,all days,4202,QLIKE,ELM split,1,1.0,1.0
+nasdaq100,21,all days,4202,QLIKE,ELM rank 1,4,0.98,0.981
+nasdaq100,21,all days,4202,QLIKE,ELM late combination,2,0.98,0.981
+nasdaq100,21,all days,4202,QLIKE,GL direct,13,0.4715,0.942
+nasdaq100,21,all days,4202,QLIKE,Fall only PDV-GL,12,0.525,0.942
+nasdaq100,21,all days,4202,QLIKE,GJR recalibrated,7,0.98,0.942
+nasdaq100,21,all days,4202,QLIKE,HAR,14,0.4715,0.942
+nasdaq100,21,all days,4202,QLIKE,log-HAR,10,0.945,0.942
+nasdaq100,21,all days,4202,QLIKE,GL activity only,11,0.264,0.8365
+nasdaq100,21,all days,4202,QLIKE,GL 4-factor,9,0.4715,0.942
+nasdaq100,21,all days,4202,QLIKE,ARCH(1000),15,0.015,0.431
+nasdaq100,21,all days,4202,QLIKE,ARCH-TSPL,8,0.4715,0.822
+nasdaq100,21,all days,4202,QLIKE,QARCH,17,0.264,0.3025
+nasdaq100,21,all days,4202,QLIKE,ZHawkes,3,0.98,0.981
+nasdaq100,21,all days,4202,QLIKE,Quadratic rough Heston,18,0.009,0.071
+nasdaq100,21,all days,4202,QLIKE,Threshold EWMA Heston,19,0.003,0.0255
+nasdaq100,21,all days,4202,QLIKE,LHAR,21,0.0,0.0005
+nasdaq100,21,all days,4202,QLIKE,GJR-GARCH,6,0.98,0.9755
+nasdaq100,21,all days,4202,QLIKE,EGARCH,16,0.0185,0.071
+nasdaq100,21,all days,4202,QLIKE,APARCH,5,0.98,0.981
+nasdaq100,21,all days,4202,QLIKE,past 21-day vol (naive),20,0.0015,0.008
+nasdaq100,21,all days,4202,MSE-var,ELM split,1,1.0,1.0
+nasdaq100,21,all days,4202,MSE-var,ELM rank 1,2,0.775,0.807
+nasdaq100,21,all days,4202,MSE-var,ELM late combination,3,0.751,0.807
+nasdaq100,21,all days,4202,MSE-var,GL direct,9,0.4665,0.681
+nasdaq100,21,all days,4202,MSE-var,Fall only PDV-GL,4,0.4665,0.681
+nasdaq100,21,all days,4202,MSE-var,GJR recalibrated,18,0.4985,0.681
+nasdaq100,21,all days,4202,MSE-var,HAR,20,0.4665,0.5735
+nasdaq100,21,all days,4202,MSE-var,log-HAR,11,0.437,0.675
+nasdaq100,21,all days,4202,MSE-var,GL activity only,14,0.4185,0.5735
+nasdaq100,21,all days,4202,MSE-var,GL 4-factor,7,0.4665,0.681
+nasdaq100,21,all days,4202,MSE-var,ARCH(1000),13,0.279,0.5735
+nasdaq100,21,all days,4202,MSE-var,ARCH-TSPL,12,0.3735,0.617
+nasdaq100,21,all days,4202,MSE-var,QARCH,5,0.437,0.681
+nasdaq100,21,all days,4202,MSE-var,ZHawkes,6,0.4665,0.681
+nasdaq100,21,all days,4202,MSE-var,Quadratic rough Heston,15,0.259,0.681
+nasdaq100,21,all days,4202,MSE-var,Threshold EWMA Heston,17,0.157,0.5735
+nasdaq100,21,all days,4202,MSE-var,LHAR,16,0.129,0.5485
+nasdaq100,21,all days,4202,MSE-var,GJR-GARCH,19,0.4985,0.681
+nasdaq100,21,all days,4202,MSE-var,EGARCH,8,0.4665,0.681
+nasdaq100,21,all days,4202,MSE-var,APARCH,10,0.4985,0.681
+nasdaq100,21,all days,4202,MSE-var,past 21-day vol (naive),21,0.4665,0.5485
+nasdaq100,21,all days,4202,MSE-vol,ELM split,1,1.0,1.0
+nasdaq100,21,all days,4202,MSE-vol,ELM rank 1,3,0.152,0.243
+nasdaq100,21,all days,4202,MSE-vol,ELM late combination,2,0.289,0.289
+nasdaq100,21,all days,4202,MSE-vol,GL direct,6,0.152,0.241
+nasdaq100,21,all days,4202,MSE-vol,Fall only PDV-GL,4,0.152,0.243
+nasdaq100,21,all days,4202,MSE-vol,GJR recalibrated,14,0.074,0.23
+nasdaq100,21,all days,4202,MSE-vol,HAR,17,0.013,0.012
+nasdaq100,21,all days,4202,MSE-vol,log-HAR,11,0.05,0.23
+nasdaq100,21,all days,4202,MSE-vol,GL activity only,10,0.0775,0.23
+nasdaq100,21,all days,4202,MSE-vol,GL 4-factor,5,0.152,0.241
+nasdaq100,21,all days,4202,MSE-vol,ARCH(1000),16,0.05,0.23
+nasdaq100,21,all days,4202,MSE-vol,ARCH-TSPL,13,0.039,0.23
+nasdaq100,21,all days,4202,MSE-vol,QARCH,12,0.0055,0.23
+nasdaq100,21,all days,4202,MSE-vol,ZHawkes,8,0.152,0.241
+nasdaq100,21,all days,4202,MSE-vol,Quadratic rough Heston,20,0.0,0.012
+nasdaq100,21,all days,4202,MSE-vol,Threshold EWMA Heston,21,0.0,0.0075
+nasdaq100,21,all days,4202,MSE-vol,LHAR,18,0.0,0.0075
+nasdaq100,21,all days,4202,MSE-vol,GJR-GARCH,15,0.05,0.23
+nasdaq100,21,all days,4202,MSE-vol,EGARCH,9,0.05,0.23
+nasdaq100,21,all days,4202,MSE-vol,APARCH,7,0.0775,0.241
+nasdaq100,21,all days,4202,MSE-vol,past 21-day vol (naive),19,0.146,0.23
+nasdaq100,21,all days,4202,MAE-vol,ELM split,1,1.0,1.0
+nasdaq100,21,all days,4202,MAE-vol,ELM rank 1,6,0.0025,0.237
+nasdaq100,21,all days,4202,MAE-vol,ELM late combination,2,0.1975,0.237
+nasdaq100,21,all days,4202,MAE-vol,GL direct,5,0.057,0.237
+nasdaq100,21,all days,4202,MAE-vol,Fall only PDV-GL,3,0.158,0.237
+nasdaq100,21,all days,4202,MAE-vol,GJR recalibrated,16,0.0,0.003
+nasdaq100,21,all days,4202,MAE-vol,HAR,18,0.0,0.0
+nasdaq100,21,all days,4202,MAE-vol,log-HAR,12,0.003,0.063
+nasdaq100,21,all days,4202,MAE-vol,GL activity only,8,0.0265,0.19
+nasdaq100,21,all days,4202,MAE-vol,GL 4-factor,4,0.057,0.237
+nasdaq100,21,all days,4202,MAE-vol,ARCH(1000),11,0.003,0.18
+nasdaq100,21,all days,4202,MAE-vol,ARCH-TSPL,13,0.0,0.0125
+nasdaq100,21,all days,4202,MAE-vol,QARCH,14,0.0,0.0095
+nasdaq100,21,all days,4202,MAE-vol,ZHawkes,7,0.049,0.237
+nasdaq100,21,all days,4202,MAE-vol,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,21,all days,4202,MAE-vol,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,21,all days,4202,MAE-vol,LHAR,19,0.0,0.0
+nasdaq100,21,all days,4202,MAE-vol,GJR-GARCH,17,0.0,0.001
+nasdaq100,21,all days,4202,MAE-vol,EGARCH,9,0.0265,0.19
+nasdaq100,21,all days,4202,MAE-vol,APARCH,10,0.0015,0.18
+nasdaq100,21,all days,4202,MAE-vol,past 21-day vol (naive),15,0.057,0.181
+nasdaq100,21,to 2012,734,QLIKE,ELM split,2,0.8755,0.9765
+nasdaq100,21,to 2012,734,QLIKE,ELM rank 1,14,0.4105,0.905
+nasdaq100,21,to 2012,734,QLIKE,ELM late combination,1,1.0,1.0
+nasdaq100,21,to 2012,734,QLIKE,GL direct,9,0.812,0.9765
+nasdaq100,21,to 2012,734,QLIKE,Fall only PDV-GL,8,0.8605,0.9765
+nasdaq100,21,to 2012,734,QLIKE,GJR recalibrated,5,0.812,0.9765
+nasdaq100,21,to 2012,734,QLIKE,HAR,11,0.812,0.9765
+nasdaq100,21,to 2012,734,QLIKE,log-HAR,16,0.8175,0.911
+nasdaq100,21,to 2012,734,QLIKE,GL activity only,7,0.8175,0.9765
+nasdaq100,21,to 2012,734,QLIKE,GL 4-factor,13,0.249,0.962
+nasdaq100,21,to 2012,734,QLIKE,ARCH(1000),10,0.725,0.9765
+nasdaq100,21,to 2012,734,QLIKE,ARCH-TSPL,6,0.4105,0.9765
+nasdaq100,21,to 2012,734,QLIKE,QARCH,15,0.4105,0.576
+nasdaq100,21,to 2012,734,QLIKE,ZHawkes,12,0.812,0.9765
+nasdaq100,21,to 2012,734,QLIKE,Quadratic rough Heston,19,0.0565,0.4695
+nasdaq100,21,to 2012,734,QLIKE,Threshold EWMA Heston,18,0.067,0.4965
+nasdaq100,21,to 2012,734,QLIKE,LHAR,21,0.074,0.103
+nasdaq100,21,to 2012,734,QLIKE,GJR-GARCH,4,0.8605,0.9765
+nasdaq100,21,to 2012,734,QLIKE,EGARCH,17,0.812,0.85
+nasdaq100,21,to 2012,734,QLIKE,APARCH,3,0.8755,0.9765
+nasdaq100,21,to 2012,734,QLIKE,past 21-day vol (naive),20,0.6105,0.551
+nasdaq100,21,to 2012,734,MSE-var,ELM split,1,1.0,1.0
+nasdaq100,21,to 2012,734,MSE-var,ELM rank 1,10,0.3605,0.852
+nasdaq100,21,to 2012,734,MSE-var,ELM late combination,2,0.692,0.852
+nasdaq100,21,to 2012,734,MSE-var,GL direct,8,0.4725,0.852
+nasdaq100,21,to 2012,734,MSE-var,Fall only PDV-GL,5,0.5215,0.852
+nasdaq100,21,to 2012,734,MSE-var,GJR recalibrated,12,0.3605,0.607
+nasdaq100,21,to 2012,734,MSE-var,HAR,15,0.214,0.607
+nasdaq100,21,to 2012,734,MSE-var,log-HAR,17,0.4725,0.607
+nasdaq100,21,to 2012,734,MSE-var,GL activity only,7,0.4725,0.852
+nasdaq100,21,to 2012,734,MSE-var,GL 4-factor,9,0.4725,0.852
+nasdaq100,21,to 2012,734,MSE-var,ARCH(1000),6,0.4725,0.852
+nasdaq100,21,to 2012,734,MSE-var,ARCH-TSPL,4,0.3605,0.852
+nasdaq100,21,to 2012,734,MSE-var,QARCH,16,0.009,0.607
+nasdaq100,21,to 2012,734,MSE-var,ZHawkes,3,0.6805,0.852
+nasdaq100,21,to 2012,734,MSE-var,Quadratic rough Heston,20,0.214,0.4965
+nasdaq100,21,to 2012,734,MSE-var,Threshold EWMA Heston,19,0.19,0.4755
+nasdaq100,21,to 2012,734,MSE-var,LHAR,21,0.0025,0.048
+nasdaq100,21,to 2012,734,MSE-var,GJR-GARCH,13,0.3725,0.607
+nasdaq100,21,to 2012,734,MSE-var,EGARCH,14,0.3605,0.607
+nasdaq100,21,to 2012,734,MSE-var,APARCH,11,0.3605,0.64
+nasdaq100,21,to 2012,734,MSE-var,past 21-day vol (naive),18,0.485,0.64
+nasdaq100,21,to 2012,734,MSE-vol,ELM split,1,1.0,1.0
+nasdaq100,21,to 2012,734,MSE-vol,ELM rank 1,14,0.3995,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,ELM late combination,2,0.74,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,GL direct,4,0.3335,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,Fall only PDV-GL,3,0.74,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,GJR recalibrated,11,0.1815,0.7115
+nasdaq100,21,to 2012,734,MSE-vol,HAR,17,0.008,0.4145
+nasdaq100,21,to 2012,734,MSE-vol,log-HAR,15,0.528,0.8535
+nasdaq100,21,to 2012,734,MSE-vol,GL activity only,6,0.626,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,GL 4-factor,5,0.2185,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,ARCH(1000),10,0.3425,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,ARCH-TSPL,9,0.1975,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,QARCH,16,0.0845,0.4165
+nasdaq100,21,to 2012,734,MSE-vol,ZHawkes,7,0.626,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,Quadratic rough Heston,21,0.008,0.0315
+nasdaq100,21,to 2012,734,MSE-vol,Threshold EWMA Heston,20,0.008,0.0375
+nasdaq100,21,to 2012,734,MSE-vol,LHAR,19,0.0,0.0265
+nasdaq100,21,to 2012,734,MSE-vol,GJR-GARCH,13,0.17,0.812
+nasdaq100,21,to 2012,734,MSE-vol,EGARCH,12,0.3995,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,APARCH,8,0.528,0.8985
+nasdaq100,21,to 2012,734,MSE-vol,past 21-day vol (naive),18,0.626,0.8985
+nasdaq100,21,to 2012,734,MAE-vol,ELM split,1,1.0,1.0
+nasdaq100,21,to 2012,734,MAE-vol,ELM rank 1,16,0.1645,0.463
+nasdaq100,21,to 2012,734,MAE-vol,ELM late combination,6,0.216,0.9625
+nasdaq100,21,to 2012,734,MAE-vol,GL direct,4,0.3885,0.9625
+nasdaq100,21,to 2012,734,MAE-vol,Fall only PDV-GL,2,0.549,0.9625
+nasdaq100,21,to 2012,734,MAE-vol,GJR recalibrated,14,0.0115,0.0705
+nasdaq100,21,to 2012,734,MAE-vol,HAR,18,0.0,0.0015
+nasdaq100,21,to 2012,734,MAE-vol,log-HAR,12,0.3695,0.572
+nasdaq100,21,to 2012,734,MAE-vol,GL activity only,5,0.487,0.9625
+nasdaq100,21,to 2012,734,MAE-vol,GL 4-factor,3,0.3885,0.9625
+nasdaq100,21,to 2012,734,MAE-vol,ARCH(1000),10,0.17,0.572
+nasdaq100,21,to 2012,734,MAE-vol,ARCH-TSPL,9,0.0385,0.572
+nasdaq100,21,to 2012,734,MAE-vol,QARCH,17,0.005,0.0675
+nasdaq100,21,to 2012,734,MAE-vol,ZHawkes,7,0.487,0.9625
+nasdaq100,21,to 2012,734,MAE-vol,Quadratic rough Heston,21,0.0,0.0015
+nasdaq100,21,to 2012,734,MAE-vol,Threshold EWMA Heston,20,0.0,0.0015
+nasdaq100,21,to 2012,734,MAE-vol,LHAR,19,0.0,0.0015
+nasdaq100,21,to 2012,734,MAE-vol,GJR-GARCH,15,0.003,0.04
+nasdaq100,21,to 2012,734,MAE-vol,EGARCH,11,0.266,0.572
+nasdaq100,21,to 2012,734,MAE-vol,APARCH,13,0.044,0.463
+nasdaq100,21,to 2012,734,MAE-vol,past 21-day vol (naive),8,0.549,0.9625
+nasdaq100,21,2013 on,3468,QLIKE,ELM split,1,1.0,1.0
+nasdaq100,21,2013 on,3468,QLIKE,ELM rank 1,2,0.97,0.9815
+nasdaq100,21,2013 on,3468,QLIKE,ELM late combination,4,0.939,0.9635
+nasdaq100,21,2013 on,3468,QLIKE,GL direct,12,0.448,0.9145
+nasdaq100,21,2013 on,3468,QLIKE,Fall only PDV-GL,13,0.578,0.9145
+nasdaq100,21,2013 on,3468,QLIKE,GJR recalibrated,7,0.939,0.946
+nasdaq100,21,2013 on,3468,QLIKE,HAR,14,0.5415,0.9145
+nasdaq100,21,2013 on,3468,QLIKE,log-HAR,8,0.9495,0.946
+nasdaq100,21,2013 on,3468,QLIKE,GL activity only,11,0.1905,0.7665
+nasdaq100,21,2013 on,3468,QLIKE,GL 4-factor,9,0.441,0.9145
+nasdaq100,21,2013 on,3468,QLIKE,ARCH(1000),15,0.0295,0.336
+nasdaq100,21,2013 on,3468,QLIKE,ARCH-TSPL,10,0.3765,0.6745
+nasdaq100,21,2013 on,3468,QLIKE,QARCH,18,0.2735,0.294
+nasdaq100,21,2013 on,3468,QLIKE,ZHawkes,3,0.97,0.9815
+nasdaq100,21,2013 on,3468,QLIKE,Quadratic rough Heston,17,0.026,0.1295
+nasdaq100,21,2013 on,3468,QLIKE,Threshold EWMA Heston,19,0.0105,0.042
+nasdaq100,21,2013 on,3468,QLIKE,LHAR,21,0.0005,0.0
+nasdaq100,21,2013 on,3468,QLIKE,GJR-GARCH,6,0.9495,0.9635
+nasdaq100,21,2013 on,3468,QLIKE,EGARCH,16,0.027,0.1295
+nasdaq100,21,2013 on,3468,QLIKE,APARCH,5,0.939,0.9635
+nasdaq100,21,2013 on,3468,QLIKE,past 21-day vol (naive),20,0.0005,0.0035
+nasdaq100,21,2013 on,3468,MSE-var,ELM split,2,0.841,0.841
+nasdaq100,21,2013 on,3468,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,21,2013 on,3468,MSE-var,ELM late combination,3,0.766,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,GL direct,9,0.512,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,Fall only PDV-GL,5,0.512,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,GJR recalibrated,19,0.524,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,HAR,20,0.512,0.631
+nasdaq100,21,2013 on,3468,MSE-var,log-HAR,11,0.512,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,GL activity only,16,0.38,0.631
+nasdaq100,21,2013 on,3468,MSE-var,GL 4-factor,8,0.512,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,ARCH(1000),14,0.2685,0.631
+nasdaq100,21,2013 on,3468,MSE-var,ARCH-TSPL,12,0.361,0.6965
+nasdaq100,21,2013 on,3468,MSE-var,QARCH,4,0.512,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,ZHawkes,6,0.512,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,Quadratic rough Heston,13,0.3475,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,Threshold EWMA Heston,17,0.2145,0.6965
+nasdaq100,21,2013 on,3468,MSE-var,LHAR,15,0.3325,0.631
+nasdaq100,21,2013 on,3468,MSE-var,GJR-GARCH,18,0.524,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,EGARCH,7,0.512,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,APARCH,10,0.524,0.7395
+nasdaq100,21,2013 on,3468,MSE-var,past 21-day vol (naive),21,0.512,0.5665
+nasdaq100,21,2013 on,3468,MSE-vol,ELM split,1,1.0,1.0
+nasdaq100,21,2013 on,3468,MSE-vol,ELM rank 1,3,0.256,0.3535
+nasdaq100,21,2013 on,3468,MSE-vol,ELM late combination,2,0.42,0.42
+nasdaq100,21,2013 on,3468,MSE-vol,GL direct,7,0.256,0.3535
+nasdaq100,21,2013 on,3468,MSE-vol,Fall only PDV-GL,4,0.256,0.3535
+nasdaq100,21,2013 on,3468,MSE-vol,GJR recalibrated,14,0.12,0.282
+nasdaq100,21,2013 on,3468,MSE-vol,HAR,17,0.0285,0.034
+nasdaq100,21,2013 on,3468,MSE-vol,log-HAR,11,0.0745,0.282
+nasdaq100,21,2013 on,3468,MSE-vol,GL activity only,12,0.098,0.282
+nasdaq100,21,2013 on,3468,MSE-vol,GL 4-factor,5,0.256,0.3535
+nasdaq100,21,2013 on,3468,MSE-vol,ARCH(1000),16,0.0745,0.282
+nasdaq100,21,2013 on,3468,MSE-vol,ARCH-TSPL,13,0.0455,0.282
+nasdaq100,21,2013 on,3468,MSE-vol,QARCH,10,0.043,0.282
+nasdaq100,21,2013 on,3468,MSE-vol,ZHawkes,8,0.2505,0.3535
+nasdaq100,21,2013 on,3468,MSE-vol,Quadratic rough Heston,20,0.0015,0.034
+nasdaq100,21,2013 on,3468,MSE-vol,Threshold EWMA Heston,21,0.0,0.02
+nasdaq100,21,2013 on,3468,MSE-vol,LHAR,18,0.0,0.02
+nasdaq100,21,2013 on,3468,MSE-vol,GJR-GARCH,15,0.0845,0.282
+nasdaq100,21,2013 on,3468,MSE-vol,EGARCH,9,0.0745,0.282
+nasdaq100,21,2013 on,3468,MSE-vol,APARCH,6,0.12,0.3535
+nasdaq100,21,2013 on,3468,MSE-vol,past 21-day vol (naive),19,0.1835,0.256
+nasdaq100,21,2013 on,3468,MAE-vol,ELM split,1,1.0,1.0
+nasdaq100,21,2013 on,3468,MAE-vol,ELM rank 1,4,0.001,0.2455
+nasdaq100,21,2013 on,3468,MAE-vol,ELM late combination,2,0.739,0.739
+nasdaq100,21,2013 on,3468,MAE-vol,GL direct,6,0.106,0.2455
+nasdaq100,21,2013 on,3468,MAE-vol,Fall only PDV-GL,3,0.1895,0.2455
+nasdaq100,21,2013 on,3468,MAE-vol,GJR recalibrated,16,0.0,0.0085
+nasdaq100,21,2013 on,3468,MAE-vol,HAR,18,0.0,0.0
+nasdaq100,21,2013 on,3468,MAE-vol,log-HAR,12,0.004,0.077
+nasdaq100,21,2013 on,3468,MAE-vol,GL activity only,8,0.0545,0.2455
+nasdaq100,21,2013 on,3468,MAE-vol,GL 4-factor,5,0.106,0.2455
+nasdaq100,21,2013 on,3468,MAE-vol,ARCH(1000),11,0.012,0.2455
+nasdaq100,21,2013 on,3468,MAE-vol,ARCH-TSPL,14,0.0,0.0335
+nasdaq100,21,2013 on,3468,MAE-vol,QARCH,13,0.001,0.0615
+nasdaq100,21,2013 on,3468,MAE-vol,ZHawkes,7,0.106,0.2455
+nasdaq100,21,2013 on,3468,MAE-vol,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,21,2013 on,3468,MAE-vol,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,21,2013 on,3468,MAE-vol,LHAR,19,0.0,0.0
+nasdaq100,21,2013 on,3468,MAE-vol,GJR-GARCH,17,0.0,0.005
+nasdaq100,21,2013 on,3468,MAE-vol,EGARCH,9,0.0545,0.2455
+nasdaq100,21,2013 on,3468,MAE-vol,APARCH,10,0.001,0.2455
+nasdaq100,21,2013 on,3468,MAE-vol,past 21-day vol (naive),15,0.106,0.2455
+nasdaq100,21,vol index >= 30,485,QLIKE,ELM split,2,0.8175,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,ELM rank 1,1,1.0,1.0
+nasdaq100,21,vol index >= 30,485,QLIKE,ELM late combination,6,0.613,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,GL direct,11,0.4255,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,Fall only PDV-GL,9,0.4255,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,GJR recalibrated,5,0.621,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,HAR,13,0.2655,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,log-HAR,12,0.1755,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,GL activity only,14,0.31,0.7295
+nasdaq100,21,vol index >= 30,485,QLIKE,GL 4-factor,8,0.4255,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,ARCH(1000),17,0.074,0.441
+nasdaq100,21,vol index >= 30,485,QLIKE,ARCH-TSPL,15,0.3885,0.794
+nasdaq100,21,vol index >= 30,485,QLIKE,QARCH,10,0.4255,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,ZHawkes,18,0.5005,0.7945
+nasdaq100,21,vol index >= 30,485,QLIKE,Quadratic rough Heston,20,0.621,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,Threshold EWMA Heston,21,0.106,0.721
+nasdaq100,21,vol index >= 30,485,QLIKE,LHAR,16,0.4255,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,GJR-GARCH,3,0.6845,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,EGARCH,7,0.528,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,APARCH,4,0.528,0.846
+nasdaq100,21,vol index >= 30,485,QLIKE,past 21-day vol (naive),19,0.029,0.0085
+nasdaq100,21,vol index >= 30,485,MSE-var,ELM split,2,0.784,0.784
+nasdaq100,21,vol index >= 30,485,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,21,vol index >= 30,485,MSE-var,ELM late combination,3,0.7805,0.733
+nasdaq100,21,vol index >= 30,485,MSE-var,GL direct,10,0.556,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,Fall only PDV-GL,5,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,GJR recalibrated,19,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,HAR,18,0.565,0.6205
+nasdaq100,21,vol index >= 30,485,MSE-var,log-HAR,11,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,GL activity only,17,0.5105,0.553
+nasdaq100,21,vol index >= 30,485,MSE-var,GL 4-factor,9,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,ARCH(1000),15,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,ARCH-TSPL,14,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,QARCH,4,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,ZHawkes,7,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,Quadratic rough Heston,6,0.641,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,Threshold EWMA Heston,12,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,LHAR,16,0.5615,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,GJR-GARCH,20,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,EGARCH,8,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,APARCH,13,0.565,0.6995
+nasdaq100,21,vol index >= 30,485,MSE-var,past 21-day vol (naive),21,0.565,0.553
+nasdaq100,21,vol index >= 30,485,MSE-vol,ELM split,1,1.0,1.0
+nasdaq100,21,vol index >= 30,485,MSE-vol,ELM rank 1,2,0.8445,0.908
+nasdaq100,21,vol index >= 30,485,MSE-vol,ELM late combination,3,0.8445,0.908
+nasdaq100,21,vol index >= 30,485,MSE-vol,GL direct,12,0.4755,0.673
+nasdaq100,21,vol index >= 30,485,MSE-vol,Fall only PDV-GL,7,0.4755,0.691
+nasdaq100,21,vol index >= 30,485,MSE-vol,GJR recalibrated,17,0.4755,0.673
+nasdaq100,21,vol index >= 30,485,MSE-vol,HAR,20,0.4755,0.6565
+nasdaq100,21,vol index >= 30,485,MSE-vol,log-HAR,11,0.4755,0.673
+nasdaq100,21,vol index >= 30,485,MSE-vol,GL activity only,18,0.3715,0.5305
+nasdaq100,21,vol index >= 30,485,MSE-vol,GL 4-factor,10,0.4755,0.6795
+nasdaq100,21,vol index >= 30,485,MSE-vol,ARCH(1000),15,0.3715,0.6565
+nasdaq100,21,vol index >= 30,485,MSE-vol,ARCH-TSPL,14,0.4755,0.673
+nasdaq100,21,vol index >= 30,485,MSE-vol,QARCH,6,0.4755,0.691
+nasdaq100,21,vol index >= 30,485,MSE-vol,ZHawkes,9,0.4755,0.691
+nasdaq100,21,vol index >= 30,485,MSE-vol,Quadratic rough Heston,4,0.7345,0.691
+nasdaq100,21,vol index >= 30,485,MSE-vol,Threshold EWMA Heston,13,0.229,0.691
+nasdaq100,21,vol index >= 30,485,MSE-vol,LHAR,19,0.168,0.5305
+nasdaq100,21,vol index >= 30,485,MSE-vol,GJR-GARCH,16,0.4755,0.673
+nasdaq100,21,vol index >= 30,485,MSE-vol,EGARCH,8,0.22,0.691
+nasdaq100,21,vol index >= 30,485,MSE-vol,APARCH,5,0.4755,0.691
+nasdaq100,21,vol index >= 30,485,MSE-vol,past 21-day vol (naive),21,0.4755,0.4015
+nasdaq100,21,vol index >= 30,485,MAE-vol,ELM split,3,0.788,0.864
+nasdaq100,21,vol index >= 30,485,MAE-vol,ELM rank 1,4,0.3305,0.651
+nasdaq100,21,vol index >= 30,485,MAE-vol,ELM late combination,2,0.9495,0.9495
+nasdaq100,21,vol index >= 30,485,MAE-vol,GL direct,14,0.339,0.3025
+nasdaq100,21,vol index >= 30,485,MAE-vol,Fall only PDV-GL,9,0.3515,0.3575
+nasdaq100,21,vol index >= 30,485,MAE-vol,GJR recalibrated,19,0.3305,0.221
+nasdaq100,21,vol index >= 30,485,MAE-vol,HAR,15,0.3515,0.3575
+nasdaq100,21,vol index >= 30,485,MAE-vol,log-HAR,11,0.3305,0.3185
+nasdaq100,21,vol index >= 30,485,MAE-vol,GL activity only,16,0.208,0.3185
+nasdaq100,21,vol index >= 30,485,MAE-vol,GL 4-factor,12,0.339,0.2835
+nasdaq100,21,vol index >= 30,485,MAE-vol,ARCH(1000),8,0.3515,0.3575
+nasdaq100,21,vol index >= 30,485,MAE-vol,ARCH-TSPL,10,0.3305,0.3575
+nasdaq100,21,vol index >= 30,485,MAE-vol,QARCH,13,0.3255,0.221
+nasdaq100,21,vol index >= 30,485,MAE-vol,ZHawkes,6,0.509,0.651
+nasdaq100,21,vol index >= 30,485,MAE-vol,Quadratic rough Heston,1,1.0,1.0
+nasdaq100,21,vol index >= 30,485,MAE-vol,Threshold EWMA Heston,5,0.3255,0.651
+nasdaq100,21,vol index >= 30,485,MAE-vol,LHAR,20,0.003,0.0335
+nasdaq100,21,vol index >= 30,485,MAE-vol,GJR-GARCH,18,0.3255,0.221
+nasdaq100,21,vol index >= 30,485,MAE-vol,EGARCH,17,0.0015,0.154
+nasdaq100,21,vol index >= 30,485,MAE-vol,APARCH,7,0.3425,0.3575
+nasdaq100,21,vol index >= 30,485,MAE-vol,past 21-day vol (naive),21,0.18,0.154
+nasdaq100,21,vol index < 15,559,QLIKE,ELM split,7,0.2775,0.5935
+nasdaq100,21,vol index < 15,559,QLIKE,ELM rank 1,12,0.04,0.3545
+nasdaq100,21,vol index < 15,559,QLIKE,ELM late combination,6,0.3455,0.7075
+nasdaq100,21,vol index < 15,559,QLIKE,GL direct,2,0.599,0.7075
+nasdaq100,21,vol index < 15,559,QLIKE,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,21,vol index < 15,559,QLIKE,GJR recalibrated,15,0.0,0.071
+nasdaq100,21,vol index < 15,559,QLIKE,HAR,17,0.0,0.003
+nasdaq100,21,vol index < 15,559,QLIKE,log-HAR,9,0.3455,0.7075
+nasdaq100,21,vol index < 15,559,QLIKE,GL activity only,4,0.599,0.7075
+nasdaq100,21,vol index < 15,559,QLIKE,GL 4-factor,3,0.599,0.7075
+nasdaq100,21,vol index < 15,559,QLIKE,ARCH(1000),5,0.3455,0.7075
+nasdaq100,21,vol index < 15,559,QLIKE,ARCH-TSPL,11,0.0,0.422
+nasdaq100,21,vol index < 15,559,QLIKE,QARCH,8,0.515,0.7075
+nasdaq100,21,vol index < 15,559,QLIKE,ZHawkes,13,0.014,0.295
+nasdaq100,21,vol index < 15,559,QLIKE,Quadratic rough Heston,19,0.0,0.0
+nasdaq100,21,vol index < 15,559,QLIKE,Threshold EWMA Heston,20,0.0,0.0
+nasdaq100,21,vol index < 15,559,QLIKE,LHAR,21,0.0015,0.003
+nasdaq100,21,vol index < 15,559,QLIKE,GJR-GARCH,16,0.0,0.0405
+nasdaq100,21,vol index < 15,559,QLIKE,EGARCH,14,0.1905,0.422
+nasdaq100,21,vol index < 15,559,QLIKE,APARCH,10,0.014,0.422
+nasdaq100,21,vol index < 15,559,QLIKE,past 21-day vol (naive),18,0.1115,0.2005
+nasdaq100,21,vol index < 15,559,MSE-var,ELM split,8,0.0065,0.252
+nasdaq100,21,vol index < 15,559,MSE-var,ELM rank 1,15,0.0005,0.0445
+nasdaq100,21,vol index < 15,559,MSE-var,ELM late combination,7,0.0055,0.2685
+nasdaq100,21,vol index < 15,559,MSE-var,GL direct,2,0.1795,0.4765
+nasdaq100,21,vol index < 15,559,MSE-var,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,21,vol index < 15,559,MSE-var,GJR recalibrated,17,0.0,0.0
+nasdaq100,21,vol index < 15,559,MSE-var,HAR,19,0.0,0.0
+nasdaq100,21,vol index < 15,559,MSE-var,log-HAR,11,0.0135,0.148
+nasdaq100,21,vol index < 15,559,MSE-var,GL activity only,6,0.0475,0.4765
+nasdaq100,21,vol index < 15,559,MSE-var,GL 4-factor,3,0.2035,0.4765
+nasdaq100,21,vol index < 15,559,MSE-var,ARCH(1000),9,0.006,0.186
+nasdaq100,21,vol index < 15,559,MSE-var,ARCH-TSPL,13,0.0,0.017
+nasdaq100,21,vol index < 15,559,MSE-var,QARCH,4,0.2305,0.4765
+nasdaq100,21,vol index < 15,559,MSE-var,ZHawkes,16,0.0005,0.0145
+nasdaq100,21,vol index < 15,559,MSE-var,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,21,vol index < 15,559,MSE-var,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,21,vol index < 15,559,MSE-var,LHAR,12,0.0135,0.186
+nasdaq100,21,vol index < 15,559,MSE-var,GJR-GARCH,18,0.0,0.0
+nasdaq100,21,vol index < 15,559,MSE-var,EGARCH,5,0.1795,0.4765
+nasdaq100,21,vol index < 15,559,MSE-var,APARCH,14,0.0005,0.0445
+nasdaq100,21,vol index < 15,559,MSE-var,past 21-day vol (naive),10,0.1795,0.295
+nasdaq100,21,vol index < 15,559,MSE-vol,ELM split,7,0.0065,0.2605
+nasdaq100,21,vol index < 15,559,MSE-vol,ELM rank 1,14,0.0005,0.0755
+nasdaq100,21,vol index < 15,559,MSE-vol,ELM late combination,9,0.0045,0.2605
+nasdaq100,21,vol index < 15,559,MSE-vol,GL direct,2,0.342,0.5605
+nasdaq100,21,vol index < 15,559,MSE-vol,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,21,vol index < 15,559,MSE-vol,GJR recalibrated,17,0.0,0.0
+nasdaq100,21,vol index < 15,559,MSE-vol,HAR,19,0.0,0.0
+nasdaq100,21,vol index < 15,559,MSE-vol,log-HAR,11,0.014,0.239
+nasdaq100,21,vol index < 15,559,MSE-vol,GL activity only,4,0.028,0.5605
+nasdaq100,21,vol index < 15,559,MSE-vol,GL 4-factor,3,0.38,0.5605
+nasdaq100,21,vol index < 15,559,MSE-vol,ARCH(1000),8,0.0065,0.2605
+nasdaq100,21,vol index < 15,559,MSE-vol,ARCH-TSPL,12,0.0,0.0465
+nasdaq100,21,vol index < 15,559,MSE-vol,QARCH,5,0.38,0.5605
+nasdaq100,21,vol index < 15,559,MSE-vol,ZHawkes,16,0.0,0.0275
+nasdaq100,21,vol index < 15,559,MSE-vol,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,21,vol index < 15,559,MSE-vol,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,21,vol index < 15,559,MSE-vol,LHAR,15,0.0065,0.0995
+nasdaq100,21,vol index < 15,559,MSE-vol,GJR-GARCH,18,0.0,0.0
+nasdaq100,21,vol index < 15,559,MSE-vol,EGARCH,6,0.38,0.5605
+nasdaq100,21,vol index < 15,559,MSE-vol,APARCH,13,0.0,0.0445
+nasdaq100,21,vol index < 15,559,MSE-vol,past 21-day vol (naive),10,0.342,0.455
+nasdaq100,21,vol index < 15,559,MAE-vol,ELM split,8,0.019,0.3005
+nasdaq100,21,vol index < 15,559,MAE-vol,ELM rank 1,15,0.0,0.0095
+nasdaq100,21,vol index < 15,559,MAE-vol,ELM late combination,10,0.0,0.3005
+nasdaq100,21,vol index < 15,559,MAE-vol,GL direct,2,0.1585,0.7795
+nasdaq100,21,vol index < 15,559,MAE-vol,Fall only PDV-GL,1,1.0,1.0
+nasdaq100,21,vol index < 15,559,MAE-vol,GJR recalibrated,17,0.0,0.0
+nasdaq100,21,vol index < 15,559,MAE-vol,HAR,19,0.0,0.0
+nasdaq100,21,vol index < 15,559,MAE-vol,log-HAR,11,0.019,0.246
+nasdaq100,21,vol index < 15,559,MAE-vol,GL activity only,6,0.0145,0.701
+nasdaq100,21,vol index < 15,559,MAE-vol,GL 4-factor,3,0.145,0.7795
+nasdaq100,21,vol index < 15,559,MAE-vol,ARCH(1000),9,0.0025,0.3005
+nasdaq100,21,vol index < 15,559,MAE-vol,ARCH-TSPL,14,0.0,0.004
+nasdaq100,21,vol index < 15,559,MAE-vol,QARCH,4,0.5555,0.7795
+nasdaq100,21,vol index < 15,559,MAE-vol,ZHawkes,16,0.0,0.002
+nasdaq100,21,vol index < 15,559,MAE-vol,Quadratic rough Heston,20,0.0,0.0
+nasdaq100,21,vol index < 15,559,MAE-vol,Threshold EWMA Heston,21,0.0,0.0
+nasdaq100,21,vol index < 15,559,MAE-vol,LHAR,12,0.0645,0.3005
+nasdaq100,21,vol index < 15,559,MAE-vol,GJR-GARCH,18,0.0,0.0
+nasdaq100,21,vol index < 15,559,MAE-vol,EGARCH,5,0.5555,0.7795
+nasdaq100,21,vol index < 15,559,MAE-vol,APARCH,13,0.0,0.004
+nasdaq100,21,vol index < 15,559,MAE-vol,past 21-day vol (naive),7,0.5555,0.727
+nasdaq100,21,2020-2022,756,QLIKE,ELM split,9,0.7815,0.7445
+nasdaq100,21,2020-2022,756,QLIKE,ELM rank 1,8,0.8685,0.846
+nasdaq100,21,2020-2022,756,QLIKE,ELM late combination,13,0.7815,0.743
+nasdaq100,21,2020-2022,756,QLIKE,GL direct,15,0.7305,0.672
+nasdaq100,21,2020-2022,756,QLIKE,Fall only PDV-GL,16,0.76,0.672
+nasdaq100,21,2020-2022,756,QLIKE,GJR recalibrated,5,0.7815,0.9495
+nasdaq100,21,2020-2022,756,QLIKE,HAR,1,1.0,1.0
+nasdaq100,21,2020-2022,756,QLIKE,log-HAR,3,0.8685,0.9495
+nasdaq100,21,2020-2022,756,QLIKE,GL activity only,12,0.525,0.6345
+nasdaq100,21,2020-2022,756,QLIKE,GL 4-factor,14,0.671,0.672
+nasdaq100,21,2020-2022,756,QLIKE,ARCH(1000),17,0.0385,0.0965
+nasdaq100,21,2020-2022,756,QLIKE,ARCH-TSPL,10,0.76,0.6345
+nasdaq100,21,2020-2022,756,QLIKE,QARCH,20,0.76,0.634
+nasdaq100,21,2020-2022,756,QLIKE,ZHawkes,4,0.8685,0.9495
+nasdaq100,21,2020-2022,756,QLIKE,Quadratic rough Heston,6,0.8685,0.9495
+nasdaq100,21,2020-2022,756,QLIKE,Threshold EWMA Heston,11,0.46,0.743
+nasdaq100,21,2020-2022,756,QLIKE,LHAR,21,0.1075,0.0965
+nasdaq100,21,2020-2022,756,QLIKE,GJR-GARCH,2,0.8685,0.9495
+nasdaq100,21,2020-2022,756,QLIKE,EGARCH,19,0.671,0.6345
+nasdaq100,21,2020-2022,756,QLIKE,APARCH,7,0.8545,0.81
+nasdaq100,21,2020-2022,756,QLIKE,past 21-day vol (naive),18,0.1075,0.0965
+nasdaq100,21,2020-2022,756,MSE-var,ELM split,2,0.822,0.8295
+nasdaq100,21,2020-2022,756,MSE-var,ELM rank 1,1,1.0,1.0
+nasdaq100,21,2020-2022,756,MSE-var,ELM late combination,3,0.822,0.8295
+nasdaq100,21,2020-2022,756,MSE-var,GL direct,11,0.822,0.807
+nasdaq100,21,2020-2022,756,MSE-var,Fall only PDV-GL,7,0.822,0.8185
+nasdaq100,21,2020-2022,756,MSE-var,GJR recalibrated,20,0.822,0.8015
+nasdaq100,21,2020-2022,756,MSE-var,HAR,18,0.822,0.8015
+nasdaq100,21,2020-2022,756,MSE-var,log-HAR,6,0.822,0.8295
+nasdaq100,21,2020-2022,756,MSE-var,GL activity only,17,0.6415,0.688
+nasdaq100,21,2020-2022,756,MSE-var,GL 4-factor,10,0.822,0.807
+nasdaq100,21,2020-2022,756,MSE-var,ARCH(1000),16,0.3835,0.688
+nasdaq100,21,2020-2022,756,MSE-var,ARCH-TSPL,15,0.7725,0.8015
+nasdaq100,21,2020-2022,756,MSE-var,QARCH,4,0.822,0.8295
+nasdaq100,21,2020-2022,756,MSE-var,ZHawkes,9,0.822,0.8185
+nasdaq100,21,2020-2022,756,MSE-var,Quadratic rough Heston,5,0.822,0.8295
+nasdaq100,21,2020-2022,756,MSE-var,Threshold EWMA Heston,14,0.4545,0.8295
+nasdaq100,21,2020-2022,756,MSE-var,LHAR,12,0.822,0.8295
+nasdaq100,21,2020-2022,756,MSE-var,GJR-GARCH,19,0.822,0.807
+nasdaq100,21,2020-2022,756,MSE-var,EGARCH,8,0.822,0.8295
+nasdaq100,21,2020-2022,756,MSE-var,APARCH,13,0.822,0.8295
+nasdaq100,21,2020-2022,756,MSE-var,past 21-day vol (naive),21,0.822,0.688
+nasdaq100,21,2020-2022,756,MSE-vol,ELM split,2,0.8565,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,ELM rank 1,1,1.0,1.0
+nasdaq100,21,2020-2022,756,MSE-vol,ELM late combination,3,0.8565,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,GL direct,13,0.787,0.8095
+nasdaq100,21,2020-2022,756,MSE-vol,Fall only PDV-GL,10,0.787,0.8825
+nasdaq100,21,2020-2022,756,MSE-vol,GJR recalibrated,12,0.787,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,HAR,15,0.828,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,log-HAR,6,0.828,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,GL activity only,19,0.6465,0.5825
+nasdaq100,21,2020-2022,756,MSE-vol,GL 4-factor,11,0.746,0.7595
+nasdaq100,21,2020-2022,756,MSE-vol,ARCH(1000),20,0.187,0.236
+nasdaq100,21,2020-2022,756,MSE-vol,ARCH-TSPL,17,0.6465,0.5825
+nasdaq100,21,2020-2022,756,MSE-vol,QARCH,14,0.6465,0.7255
+nasdaq100,21,2020-2022,756,MSE-vol,ZHawkes,9,0.787,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,Quadratic rough Heston,5,0.8565,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,Threshold EWMA Heston,16,0.306,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,LHAR,18,0.1225,0.5825
+nasdaq100,21,2020-2022,756,MSE-vol,GJR-GARCH,8,0.828,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,EGARCH,7,0.6465,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,APARCH,4,0.828,0.8905
+nasdaq100,21,2020-2022,756,MSE-vol,past 21-day vol (naive),21,0.677,0.5825
+nasdaq100,21,2020-2022,756,MAE-vol,ELM split,3,0.7245,0.872
+nasdaq100,21,2020-2022,756,MAE-vol,ELM rank 1,2,0.7245,0.873
+nasdaq100,21,2020-2022,756,MAE-vol,ELM late combination,1,1.0,1.0
+nasdaq100,21,2020-2022,756,MAE-vol,GL direct,15,0.6745,0.6235
+nasdaq100,21,2020-2022,756,MAE-vol,Fall only PDV-GL,13,0.7115,0.7235
+nasdaq100,21,2020-2022,756,MAE-vol,GJR recalibrated,11,0.7115,0.8115
+nasdaq100,21,2020-2022,756,MAE-vol,HAR,9,0.7245,0.8115
+nasdaq100,21,2020-2022,756,MAE-vol,log-HAR,6,0.7245,0.853
+nasdaq100,21,2020-2022,756,MAE-vol,GL activity only,18,0.5345,0.503
+nasdaq100,21,2020-2022,756,MAE-vol,GL 4-factor,14,0.5345,0.5195
+nasdaq100,21,2020-2022,756,MAE-vol,ARCH(1000),20,0.0805,0.099
+nasdaq100,21,2020-2022,756,MAE-vol,ARCH-TSPL,17,0.5345,0.416
+nasdaq100,21,2020-2022,756,MAE-vol,QARCH,16,0.331,0.503
+nasdaq100,21,2020-2022,756,MAE-vol,ZHawkes,12,0.7245,0.8115
+nasdaq100,21,2020-2022,756,MAE-vol,Quadratic rough Heston,4,0.7245,0.873
+nasdaq100,21,2020-2022,756,MAE-vol,Threshold EWMA Heston,7,0.6745,0.853
+nasdaq100,21,2020-2022,756,MAE-vol,LHAR,19,0.015,0.367
+nasdaq100,21,2020-2022,756,MAE-vol,GJR-GARCH,8,0.7245,0.8115
+nasdaq100,21,2020-2022,756,MAE-vol,EGARCH,10,0.7245,0.8115
+nasdaq100,21,2020-2022,756,MAE-vol,APARCH,5,0.7245,0.853
+nasdaq100,21,2020-2022,756,MAE-vol,past 21-day vol (naive),21,0.6095,0.5195
