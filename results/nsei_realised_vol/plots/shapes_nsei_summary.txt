@@ -1,0 +1,156 @@
+lag-0 impact = vol points one day's return z adds to the next forecast; steady state = points added if every day had return z
+memory lag = lag within which half of the memory's total weight lies (split: falls / rallies)
+
+h= 1  ELM rank 1               2010  a=  13.9  lag-0 impact z=-3 +16.97 z=+3  +4.33  steady state z=-3   +79.3 z=+3   +20.2  memory lag (days) 3
+h= 1  ELM rank 1               2011  a=  14.2  lag-0 impact z=-3 +16.96 z=+3  +4.46  steady state z=-3   +70.8 z=+3   +18.6  memory lag (days) 2
+h= 1  ELM rank 1               2012  a=  14.1  lag-0 impact z=-3 +16.55 z=+3  +4.10  steady state z=-3   +74.9 z=+3   +18.6  memory lag (days) 2
+h= 1  ELM rank 1               2013  a=  13.4  lag-0 impact z=-3 +16.38 z=+3  +4.16  steady state z=-3   +78.9 z=+3   +20.0  memory lag (days) 3
+h= 1  ELM rank 1               2014  a=  12.1  lag-0 impact z=-3 +16.25 z=+3  +3.98  steady state z=-3   +94.8 z=+3   +23.2  memory lag (days) 4
+h= 1  ELM rank 1               2015  a=  10.7  lag-0 impact z=-3 +16.30 z=+3  +3.85  steady state z=-3  +112.8 z=+3   +26.7  memory lag (days) 5
+h= 1  ELM rank 1               2016  a=   9.6  lag-0 impact z=-3 +15.86 z=+3  +3.88  steady state z=-3  +120.6 z=+3   +29.5  memory lag (days) 6
+h= 1  ELM rank 1               2017  a=   9.3  lag-0 impact z=-3 +15.73 z=+3  +3.91  steady state z=-3  +129.2 z=+3   +32.1  memory lag (days) 8
+h= 1  ELM rank 1               2018  a=   8.2  lag-0 impact z=-3 +15.90 z=+3  +4.04  steady state z=-3  +138.7 z=+3   +35.2  memory lag (days) 9
+h= 1  ELM rank 1               2019  a=   7.5  lag-0 impact z=-3 +15.73 z=+3  +3.86  steady state z=-3  +138.3 z=+3   +34.0  memory lag (days) 9
+h= 1  ELM rank 1               2020  a=   7.5  lag-0 impact z=-3 +16.09 z=+3  +3.94  steady state z=-3  +143.9 z=+3   +35.2  memory lag (days) 10
+h= 1  ELM rank 1               2021  a=   8.1  lag-0 impact z=-3 +14.85 z=+3  +3.66  steady state z=-3  +148.3 z=+3   +36.5  memory lag (days) 9
+h= 1  ELM rank 1               2022  a=   7.9  lag-0 impact z=-3 +14.82 z=+3  +3.73  steady state z=-3  +145.2 z=+3   +36.6  memory lag (days) 9
+h= 1  ELM rank 1               2023  a=   8.0  lag-0 impact z=-3 +14.94 z=+3  +3.63  steady state z=-3  +148.4 z=+3   +36.1  memory lag (days) 9
+h= 1  ELM rank 1               2024  a=   7.6  lag-0 impact z=-3 +14.74 z=+3  +3.67  steady state z=-3  +147.1 z=+3   +36.6  memory lag (days) 9
+h= 1  ELM rank 1               2025  a=   7.7  lag-0 impact z=-3 +14.85 z=+3  +3.71  steady state z=-3  +149.4 z=+3   +37.3  memory lag (days) 10
+h= 1  ELM rank 1               2026  a=   6.5  lag-0 impact z=-3 +11.22 z=+3  -1.20  steady state z=-3  -119.0 z=+3  +160.4  memory lag (days) 292
+h= 1  ELM split                2010  a=  16.1  lag-0 impact z=-3 +17.34 z=+3  -1.55  steady state z=-3   +22.9 z=+3   +99.0  memory lag (days) falls 0, rallies 77
+h= 1  ELM split                2011  a=  15.4  lag-0 impact z=-3 +17.34 z=+3  -1.23  steady state z=-3   +27.0 z=+3   +83.7  memory lag (days) falls 0, rallies 47
+h= 1  ELM split                2012  a=  15.7  lag-0 impact z=-3 +17.06 z=+3  -1.22  steady state z=-3   +30.8 z=+3   +82.8  memory lag (days) falls 0, rallies 61
+h= 1  ELM split                2013  a=  13.6  lag-0 impact z=-3 +16.79 z=+3  -1.58  steady state z=-3   +46.7 z=+3   +73.1  memory lag (days) falls 1, rallies 39
+h= 1  ELM split                2014  a=  11.6  lag-0 impact z=-3 +16.52 z=+3  -1.75  steady state z=-3   +67.9 z=+3   +66.8  memory lag (days) falls 2, rallies 36
+h= 1  ELM split                2015  a=  10.0  lag-0 impact z=-3 +16.69 z=+3  -1.82  steady state z=-3   +84.2 z=+3   +70.9  memory lag (days) falls 3, rallies 45
+h= 1  ELM split                2016  a=   8.9  lag-0 impact z=-3 +16.23 z=+3  -1.57  steady state z=-3   +86.5 z=+3   +73.4  memory lag (days) falls 3, rallies 49
+h= 1  ELM split                2017  a=   8.8  lag-0 impact z=-3 +16.03 z=+3  -1.67  steady state z=-3   +88.2 z=+3   +81.2  memory lag (days) falls 3, rallies 74
+h= 1  ELM split                2018  a=   7.3  lag-0 impact z=-3 +16.34 z=+3  -1.52  steady state z=-3   +88.7 z=+3   +94.9  memory lag (days) falls 3, rallies 100
+h= 1  ELM split                2019  a=   7.0  lag-0 impact z=-3 +16.10 z=+3  -1.70  steady state z=-3   +89.5 z=+3   +84.9  memory lag (days) falls 3, rallies 70
+h= 1  ELM split                2020  a=   7.0  lag-0 impact z=-3 +16.41 z=+3  -1.24  steady state z=-3   +88.6 z=+3   +87.0  memory lag (days) falls 3, rallies 72
+h= 1  ELM split                2021  a=   8.3  lag-0 impact z=-3 +15.30 z=+3  +0.00  steady state z=-3  +103.4 z=+3   +78.2  memory lag (days) falls 4, rallies 54
+h= 1  ELM split                2022  a=   8.1  lag-0 impact z=-3 +15.25 z=+3  +0.30  steady state z=-3  +101.5 z=+3   +75.7  memory lag (days) falls 4, rallies 49
+h= 1  ELM split                2023  a=   8.1  lag-0 impact z=-3 +15.43 z=+3  +0.24  steady state z=-3  +103.8 z=+3   +76.0  memory lag (days) falls 4, rallies 54
+h= 1  ELM split                2024  a=   7.9  lag-0 impact z=-3 +15.21 z=+3  +0.05  steady state z=-3   +95.3 z=+3   +82.8  memory lag (days) falls 3, rallies 64
+h= 1  ELM split                2025  a=   7.8  lag-0 impact z=-3 +15.31 z=+3  +0.62  steady state z=-3  +102.8 z=+3   +80.7  memory lag (days) falls 4, rallies 66
+h= 1  ELM split                2026  a=   4.0  lag-0 impact z=-3 +15.28 z=+3  +0.34  steady state z=-3   +97.3 z=+3   +79.2  memory lag (days) falls 3, rallies 85
+h= 1  ELM late combination     2010  a=  13.1  lag-0 impact z=-3 +15.54 z=+3  +3.25  steady state z=-3   +92.3 z=+3   +21.5  memory lag (days) nonlinear 10, signed 53
+h= 1  ELM late combination     2011  a=  13.6  lag-0 impact z=-3 +15.41 z=+3  +3.30  steady state z=-3   +80.9 z=+3   +17.9  memory lag (days) nonlinear 11, signed 74
+h= 1  ELM late combination     2012  a=  13.3  lag-0 impact z=-3 +14.92 z=+3  +2.95  steady state z=-3   +88.1 z=+3   +18.5  memory lag (days) nonlinear 10, signed 58
+h= 1  ELM late combination     2013  a=  12.3  lag-0 impact z=-3 +14.80 z=+3  +2.97  steady state z=-3   +94.0 z=+3   +20.8  memory lag (days) nonlinear 10, signed 57
+h= 1  ELM late combination     2014  a=  11.3  lag-0 impact z=-3 +14.63 z=+3  +2.86  steady state z=-3  +107.3 z=+3   +23.4  memory lag (days) nonlinear 9, signed 58
+h= 1  ELM late combination     2015  a=   9.9  lag-0 impact z=-3 +14.71 z=+3  +2.76  steady state z=-3  +124.1 z=+3   +27.0  memory lag (days) nonlinear 9, signed 54
+h= 1  ELM late combination     2016  a=   9.0  lag-0 impact z=-3 +14.34 z=+3  +2.75  steady state z=-3  +129.3 z=+3   +29.1  memory lag (days) nonlinear 9, signed 52
+h= 1  ELM late combination     2017  a=   8.9  lag-0 impact z=-3 +14.27 z=+3  +2.87  steady state z=-3  +135.8 z=+3   +31.0  memory lag (days) nonlinear 9, signed 79
+h= 1  ELM late combination     2018  a=   7.8  lag-0 impact z=-3 +13.94 z=+3  +2.70  steady state z=-3  +145.7 z=+3   +34.2  memory lag (days) nonlinear 11, signed 62
+h= 1  ELM late combination     2019  a=   7.3  lag-0 impact z=-3 +13.96 z=+3  +2.63  steady state z=-3  +142.9 z=+3   +32.0  memory lag (days) nonlinear 11, signed 82
+h= 1  ELM late combination     2020  a=   7.2  lag-0 impact z=-3 +14.38 z=+3  +2.69  steady state z=-3  +148.6 z=+3   +32.8  memory lag (days) nonlinear 12, signed 91
+h= 1  ELM late combination     2021  a=   7.6  lag-0 impact z=-3 +13.29 z=+3  +2.05  steady state z=-3   +89.2 z=+3   +63.0  memory lag (days) nonlinear 13, signed 161
+h= 1  ELM late combination     2022  a=   7.4  lag-0 impact z=-3 +12.61 z=+3  +2.40  steady state z=-3  +117.4 z=+3   +67.6  memory lag (days) nonlinear 13, signed 147
+h= 1  ELM late combination     2023  a=   7.6  lag-0 impact z=-3 +11.73 z=+3  +1.56  steady state z=-3   +57.6 z=+3  +101.9  memory lag (days) nonlinear 20, signed 111
+h= 1  ELM late combination     2024  a=   7.0  lag-0 impact z=-3 +12.98 z=+3  +1.16  steady state z=-3   +26.4 z=+3   +88.5  memory lag (days) nonlinear 20, signed 201
+h= 1  ELM late combination     2025  a=   7.1  lag-0 impact z=-3 +13.10 z=+3  +1.38  steady state z=-3   +41.2 z=+3   +96.4  memory lag (days) nonlinear 21, signed 293
+h= 1  ELM late combination     2026  a=   6.6  lag-0 impact z=-3 +13.84 z=+3  +2.36  steady state z=-3   +95.1 z=+3   +69.9  memory lag (days) nonlinear 14, signed 286
+h= 5  ELM rank 1               2010  a=  17.1  lag-0 impact z=-3 +17.23 z=+3  +7.90  steady state z=-3   +78.5 z=+3   +35.9  memory lag (days) 2
+h= 5  ELM rank 1               2011  a=  17.5  lag-0 impact z=-3 +17.47 z=+3  +8.09  steady state z=-3   +69.9 z=+3   +32.4  memory lag (days) 2
+h= 5  ELM rank 1               2012  a=  17.2  lag-0 impact z=-3 +16.99 z=+3  +7.68  steady state z=-3   +74.7 z=+3   +33.8  memory lag (days) 2
+h= 5  ELM rank 1               2013  a=  16.4  lag-0 impact z=-3 +17.02 z=+3  +7.73  steady state z=-3   +79.5 z=+3   +36.1  memory lag (days) 3
+h= 5  ELM rank 1               2014  a=  13.9  lag-0 impact z=-3 +15.02 z=+3  +6.42  steady state z=-3   +41.8 z=+3   +86.6  memory lag (days) 4
+h= 5  ELM rank 1               2015  a=  13.2  lag-0 impact z=-3 +16.43 z=+3  +7.47  steady state z=-3  +111.4 z=+3   +50.6  memory lag (days) 5
+h= 5  ELM rank 1               2016  a=  11.9  lag-0 impact z=-3 +15.19 z=+3  +6.15  steady state z=-3   +62.2 z=+3   +82.9  memory lag (days) 8
+h= 5  ELM rank 1               2017  a=  11.5  lag-0 impact z=-3 +16.01 z=+3  +7.48  steady state z=-3  +128.1 z=+3   +59.9  memory lag (days) 7
+h= 5  ELM rank 1               2018  a=  10.1  lag-0 impact z=-3 +16.25 z=+3  +7.73  steady state z=-3  +139.1 z=+3   +66.2  memory lag (days) 9
+h= 5  ELM rank 1               2019  a=   9.1  lag-0 impact z=-3 +16.17 z=+3  +7.45  steady state z=-3  +142.0 z=+3   +65.4  memory lag (days) 10
+h= 5  ELM rank 1               2020  a=   8.9  lag-0 impact z=-3 +16.43 z=+3  +7.19  steady state z=-3  +147.5 z=+3   +64.5  memory lag (days) 11
+h= 5  ELM rank 1               2021  a=   9.9  lag-0 impact z=-3 +17.13 z=+3  +6.63  steady state z=-3  +153.2 z=+3   +59.3  memory lag (days) 9
+h= 5  ELM rank 1               2022  a=   9.6  lag-0 impact z=-3 +17.17 z=+3  +6.67  steady state z=-3  +150.8 z=+3   +58.5  memory lag (days) 9
+h= 5  ELM rank 1               2023  a=   9.7  lag-0 impact z=-3 +17.15 z=+3  +6.46  steady state z=-3  +155.6 z=+3   +58.6  memory lag (days) 9
+h= 5  ELM rank 1               2024  a=   9.1  lag-0 impact z=-3 +16.04 z=+3  +5.24  steady state z=-3  +102.6 z=+3   +78.5  memory lag (days) 14
+h= 5  ELM rank 1               2025  a=   8.8  lag-0 impact z=-3 +14.89 z=+3  +4.00  steady state z=-3   +31.3 z=+3  +125.5  memory lag (days) 30
+h= 5  ELM rank 1               2026  a=   8.6  lag-0 impact z=-3 +15.93 z=+3  +4.88  steady state z=-3   +85.4 z=+3   +92.2  memory lag (days) 16
+h= 5  ELM split                2010  a=  19.5  lag-0 impact z=-3 +18.21 z=+3  +3.87  steady state z=-3   -23.6 z=+3  +178.7  memory lag (days) falls 0, rallies 24
+h= 5  ELM split                2011  a=  19.2  lag-0 impact z=-3 +18.53 z=+3  +3.77  steady state z=-3   -16.2 z=+3  +155.0  memory lag (days) falls 846, rallies 78
+h= 5  ELM split                2012  a=  19.2  lag-0 impact z=-3 +18.06 z=+3  +3.36  steady state z=-3    -9.2 z=+3  +153.1  memory lag (days) falls 840, rallies 78
+h= 5  ELM split                2013  a=  17.5  lag-0 impact z=-3 +18.05 z=+3  +3.09  steady state z=-3    +2.7 z=+3  +152.0  memory lag (days) falls 965, rallies 66
+h= 5  ELM split                2014  a=  14.3  lag-0 impact z=-3 +17.56 z=+3  +2.65  steady state z=-3   +31.9 z=+3  +140.4  memory lag (days) falls 2, rallies 92
+h= 5  ELM split                2015  a=  12.5  lag-0 impact z=-3 +17.55 z=+3  +2.47  steady state z=-3   +45.2 z=+3  +156.1  memory lag (days) falls 1, rallies 76
+h= 5  ELM split                2016  a=  10.3  lag-0 impact z=-3 +17.22 z=+3  +2.24  steady state z=-3   +57.6 z=+3  +150.1  memory lag (days) falls 1, rallies 62
+h= 5  ELM split                2017  a=  11.0  lag-0 impact z=-3 +16.98 z=+3  +2.15  steady state z=-3   +62.2 z=+3  +153.7  memory lag (days) falls 1, rallies 78
+h= 5  ELM split                2018  a=   9.0  lag-0 impact z=-3 +17.46 z=+3  +2.21  steady state z=-3   +62.2 z=+3  +174.9  memory lag (days) falls 1, rallies 92
+h= 5  ELM split                2019  a=   8.4  lag-0 impact z=-3 +17.33 z=+3  +1.66  steady state z=-3   +69.0 z=+3  +159.2  memory lag (days) falls 2, rallies 65
+h= 5  ELM split                2020  a=   8.2  lag-0 impact z=-3 +17.50 z=+3  +1.83  steady state z=-3   +63.4 z=+3  +166.6  memory lag (days) falls 1, rallies 81
+h= 5  ELM split                2021  a=  10.1  lag-0 impact z=-3 +18.01 z=+3  +2.58  steady state z=-3   +72.9 z=+3  +157.3  memory lag (days) falls 2, rallies 76
+h= 5  ELM split                2022  a=  10.1  lag-0 impact z=-3 +18.04 z=+3  +2.63  steady state z=-3   +72.6 z=+3  +150.8  memory lag (days) falls 2, rallies 67
+h= 5  ELM split                2023  a=  10.1  lag-0 impact z=-3 +18.08 z=+3  +2.47  steady state z=-3   +74.5 z=+3  +154.7  memory lag (days) falls 2, rallies 73
+h= 5  ELM split                2024  a=   8.6  lag-0 impact z=-3 +17.76 z=+3  +2.16  steady state z=-3   +67.3 z=+3  +161.3  memory lag (days) falls 2, rallies 83
+h= 5  ELM split                2025  a=   8.3  lag-0 impact z=-3 +17.48 z=+3  +2.48  steady state z=-3   +73.7 z=+3  +158.4  memory lag (days) falls 2, rallies 83
+h= 5  ELM split                2026  a=   8.4  lag-0 impact z=-3 +17.68 z=+3  +2.13  steady state z=-3   +67.7 z=+3  +155.5  memory lag (days) falls 2, rallies 100
+h= 5  ELM late combination     2010  a=  16.7  lag-0 impact z=-3 +16.39 z=+3  +7.33  steady state z=-3   +84.8 z=+3   +39.1  memory lag (days) nonlinear 13, signed 66
+h= 5  ELM late combination     2011  a=  17.2  lag-0 impact z=-3 +16.63 z=+3  +7.48  steady state z=-3   +74.5 z=+3   +34.1  memory lag (days) nonlinear 15, signed 196
+h= 5  ELM late combination     2012  a=  16.5  lag-0 impact z=-3 +15.31 z=+3  +6.49  steady state z=-3   +84.7 z=+3   +37.8  memory lag (days) nonlinear 12, signed 110
+h= 5  ELM late combination     2013  a=  15.7  lag-0 impact z=-3 +15.68 z=+3  +6.73  steady state z=-3   +88.9 z=+3   +39.9  memory lag (days) nonlinear 13, signed 139
+h= 5  ELM late combination     2014  a=  14.5  lag-0 impact z=-3 +15.11 z=+3  +6.41  steady state z=-3  +100.6 z=+3   +45.0  memory lag (days) nonlinear 11, signed 128
+h= 5  ELM late combination     2015  a=  12.9  lag-0 impact z=-3 +16.11 z=+3  +7.20  steady state z=-3  +114.7 z=+3   +52.7  memory lag (days) nonlinear 10, signed 264
+h= 5  ELM late combination     2016  a=  11.4  lag-0 impact z=-3 +15.31 z=+3  +6.70  steady state z=-3  +125.3 z=+3   +59.2  memory lag (days) nonlinear 10, signed 123
+h= 5  ELM late combination     2017  a=  11.2  lag-0 impact z=-3 +15.12 z=+3  +6.81  steady state z=-3  +130.7 z=+3   +62.5  memory lag (days) nonlinear 9, signed 205
+h= 5  ELM late combination     2018  a=   9.9  lag-0 impact z=-3 +16.07 z=+3  +7.57  steady state z=-3  +139.6 z=+3   +70.3  memory lag (days) nonlinear 10, signed 214
+h= 5  ELM late combination     2019  a=   9.0  lag-0 impact z=-3 +15.47 z=+3  +6.92  steady state z=-3  +142.9 z=+3   +67.3  memory lag (days) nonlinear 10, signed 251
+h= 5  ELM late combination     2020  a=   8.7  lag-0 impact z=-3 +15.39 z=+3  +6.42  steady state z=-3  +146.8 z=+3   +68.1  memory lag (days) nonlinear 11, signed 159
+h= 5  ELM late combination     2021  a=   9.3  lag-0 impact z=-3 +14.81 z=+3  +5.03  steady state z=-3   +92.3 z=+3  +101.7  memory lag (days) nonlinear 13, signed 206
+h= 5  ELM late combination     2022  a=   8.6  lag-0 impact z=-3 +14.20 z=+3  +3.84  steady state z=-3   +20.4 z=+3  +130.5  memory lag (days) nonlinear 19, signed 144
+h= 5  ELM late combination     2023  a=   9.6  lag-0 impact z=-3 +15.46 z=+3  +4.72  steady state z=-3   +96.7 z=+3   +79.3  memory lag (days) nonlinear 12, signed 280
+h= 5  ELM late combination     2024  a=   8.6  lag-0 impact z=-3 +15.41 z=+3  +5.11  steady state z=-3   +95.3 z=+3  +104.7  memory lag (days) nonlinear 13, signed 254
+h= 5  ELM late combination     2025  a=   8.5  lag-0 impact z=-3 +12.57 z=+3  +3.87  steady state z=-3   +66.7 z=+3  +131.8  memory lag (days) nonlinear 23, signed 123
+h= 5  ELM late combination     2026  a=   8.7  lag-0 impact z=-3 +16.37 z=+3  +5.73  steady state z=-3  +155.8 z=+3   +58.5  memory lag (days) nonlinear 11, signed 247
+h=21  ELM rank 1               2010  a=  18.8  lag-0 impact z=-3  +9.07 z=+3  +6.90  steady state z=-3   +26.1 z=+3   +72.1  memory lag (days) 3
+h=21  ELM rank 1               2011  a=  19.5  lag-0 impact z=-3  +9.36 z=+3  +7.26  steady state z=-3   +29.5 z=+3   +49.0  memory lag (days) 2
+h=21  ELM rank 1               2012  a=  20.3  lag-0 impact z=-3 +10.07 z=+3  +7.54  steady state z=-3   +41.8 z=+3   +31.3  memory lag (days) 2
+h=21  ELM rank 1               2013  a=  18.0  lag-0 impact z=-3  +9.07 z=+3  +7.02  steady state z=-3   +36.8 z=+3   +58.5  memory lag (days) 2
+h=21  ELM rank 1               2014  a=  17.8  lag-0 impact z=-3  +9.78 z=+3  +7.52  steady state z=-3   +57.7 z=+3   +44.4  memory lag (days) 3
+h=21  ELM rank 1               2015  a=  14.6  lag-0 impact z=-3  +9.43 z=+3  +7.56  steady state z=-3   +78.4 z=+3   +62.9  memory lag (days) 7
+h=21  ELM rank 1               2016  a=  13.2  lag-0 impact z=-3  +9.53 z=+3  +7.53  steady state z=-3   +87.3 z=+3   +69.1  memory lag (days) 9
+h=21  ELM rank 1               2017  a=  12.4  lag-0 impact z=-3  +9.27 z=+3  +7.49  steady state z=-3   +94.9 z=+3   +76.6  memory lag (days) 12
+h=21  ELM rank 1               2018  a=  10.3  lag-0 impact z=-3  +9.05 z=+3  +7.62  steady state z=-3  +102.2 z=+3   +86.1  memory lag (days) 16
+h=21  ELM rank 1               2019  a=   9.3  lag-0 impact z=-3  +9.17 z=+3  +7.40  steady state z=-3  +106.0 z=+3   +85.5  memory lag (days) 17
+h=21  ELM rank 1               2020  a=   8.9  lag-0 impact z=-3  +9.40 z=+3  +7.11  steady state z=-3  +111.6 z=+3   +84.4  memory lag (days) 19
+h=21  ELM rank 1               2021  a=  10.7  lag-0 impact z=-3 +11.16 z=+3  +7.14  steady state z=-3  +116.4 z=+3   +74.5  memory lag (days) 14
+h=21  ELM rank 1               2022  a=  10.3  lag-0 impact z=-3 +10.92 z=+3  +7.09  steady state z=-3  +114.0 z=+3   +74.0  memory lag (days) 14
+h=21  ELM rank 1               2023  a=  10.4  lag-0 impact z=-3 +11.04 z=+3  +7.11  steady state z=-3  +118.0 z=+3   +76.1  memory lag (days) 14
+h=21  ELM rank 1               2024  a=   9.5  lag-0 impact z=-3 +10.81 z=+3  +7.09  steady state z=-3  +116.2 z=+3   +76.2  memory lag (days) 15
+h=21  ELM rank 1               2025  a=  10.0  lag-0 impact z=-3 +10.44 z=+3  +6.97  steady state z=-3  +116.3 z=+3   +77.6  memory lag (days) 16
+h=21  ELM rank 1               2026  a=   9.2  lag-0 impact z=-3 +10.46 z=+3  +6.64  steady state z=-3  +116.8 z=+3   +74.3  memory lag (days) 17
+h=21  ELM split                2010  a=  18.9  lag-0 impact z=-3 +12.23 z=+3  +2.63  steady state z=-3  -147.8 z=+3  +284.0  memory lag (days) falls 628, rallies 97
+h=21  ELM split                2011  a=  20.9  lag-0 impact z=-3 +12.51 z=+3  +2.41  steady state z=-3  -151.5 z=+3  +254.8  memory lag (days) falls 625, rallies 64
+h=21  ELM split                2012  a=  21.3  lag-0 impact z=-3 +12.40 z=+3  +2.63  steady state z=-3  -134.9 z=+3  +239.5  memory lag (days) falls 630, rallies 87
+h=21  ELM split                2013  a=  19.0  lag-0 impact z=-3 +12.42 z=+3  +2.33  steady state z=-3  -134.2 z=+3  +262.1  memory lag (days) falls 629, rallies 108
+h=21  ELM split                2014  a=  14.4  lag-0 impact z=-3 +12.21 z=+3  +2.24  steady state z=-3   -89.2 z=+3  +252.4  memory lag (days) falls 730, rallies 113
+h=21  ELM split                2015  a=   8.2  lag-0 impact z=-3 +12.25 z=+3  +2.11  steady state z=-3   -66.8 z=+3  +281.9  memory lag (days) falls 761, rallies 97
+h=21  ELM split                2016  a=   8.5  lag-0 impact z=-3 +12.48 z=+3  +2.30  steady state z=-3   -55.6 z=+3  +259.2  memory lag (days) falls 824, rallies 104
+h=21  ELM split                2017  a=   7.3  lag-0 impact z=-3 +12.01 z=+3  +2.17  steady state z=-3   -46.7 z=+3  +270.4  memory lag (days) falls 894, rallies 89
+h=21  ELM split                2018  a=   4.2  lag-0 impact z=-3 +12.32 z=+3  +2.12  steady state z=-3   -42.0 z=+3  +291.1  memory lag (days) falls 2, rallies 39
+h=21  ELM split                2019  a=   5.1  lag-0 impact z=-3 +12.45 z=+3  +2.05  steady state z=-3   -20.2 z=+3  +243.8  memory lag (days) falls 895, rallies 94
+h=21  ELM split                2020  a=   5.1  lag-0 impact z=-3 +12.41 z=+3  +2.18  steady state z=-3   -22.8 z=+3  +255.6  memory lag (days) falls 723, rallies 164
+h=21  ELM split                2021  a=   8.4  lag-0 impact z=-3 +13.17 z=+3  +2.63  steady state z=-3   -11.0 z=+3  +247.0  memory lag (days) falls 898, rallies 198
+h=21  ELM split                2022  a=   8.6  lag-0 impact z=-3 +13.13 z=+3  +2.78  steady state z=-3   -14.5 z=+3  +241.9  memory lag (days) falls 0, rallies 71
+h=21  ELM split                2023  a=   8.4  lag-0 impact z=-3 +13.31 z=+3  +2.80  steady state z=-3   -14.0 z=+3  +249.4  memory lag (days) falls 946, rallies 134
+h=21  ELM split                2024  a=   7.7  lag-0 impact z=-3 +12.98 z=+3  +2.72  steady state z=-3   -15.4 z=+3  +248.2  memory lag (days) falls 967, rallies 97
+h=21  ELM split                2025  a=   7.4  lag-0 impact z=-3 +12.68 z=+3  +2.62  steady state z=-3   -16.7 z=+3  +256.5  memory lag (days) falls 889, rallies 133
+h=21  ELM split                2026  a=   6.4  lag-0 impact z=-3 +12.55 z=+3  +2.43  steady state z=-3   -11.2 z=+3  +243.1  memory lag (days) falls 1, rallies 101
+h=21  ELM late combination     2010  a=  17.3  lag-0 impact z=-3  +7.38 z=+3  +5.65  steady state z=-3   +49.2 z=+3   +78.7  memory lag (days) nonlinear 36, signed 53
+h=21  ELM late combination     2011  a=  19.6  lag-0 impact z=-3  +8.42 z=+3  +6.31  steady state z=-3   +45.2 z=+3   +37.7  memory lag (days) nonlinear 39, signed 49
+h=21  ELM late combination     2012  a=  18.9  lag-0 impact z=-3  +8.23 z=+3  +6.07  steady state z=-3   +52.0 z=+3   +43.1  memory lag (days) nonlinear 27, signed 47
+h=21  ELM late combination     2013  a=  16.8  lag-0 impact z=-3  +7.71 z=+3  +5.89  steady state z=-3   +49.9 z=+3   +65.6  memory lag (days) nonlinear 38, signed 60
+h=21  ELM late combination     2014  a=  16.4  lag-0 impact z=-3  +8.05 z=+3  +6.06  steady state z=-3   +65.9 z=+3   +57.1  memory lag (days) nonlinear 23, signed 60
+h=21  ELM late combination     2015  a=  13.3  lag-0 impact z=-3  +7.87 z=+3  +6.13  steady state z=-3   +82.5 z=+3   +76.9  memory lag (days) nonlinear 18, signed 64
+h=21  ELM late combination     2016  a=  12.1  lag-0 impact z=-3  +7.87 z=+3  +5.97  steady state z=-3   +88.7 z=+3   +81.6  memory lag (days) nonlinear 17, signed 72
+h=21  ELM late combination     2017  a=  11.7  lag-0 impact z=-3  +7.87 z=+3  +6.17  steady state z=-3   +93.3 z=+3   +87.3  memory lag (days) nonlinear 17, signed 87
+h=21  ELM late combination     2018  a=   9.8  lag-0 impact z=-3  +7.31 z=+3  +5.97  steady state z=-3   +97.8 z=+3   +97.1  memory lag (days) nonlinear 18, signed 83
+h=21  ELM late combination     2019  a=   8.8  lag-0 impact z=-3  +7.54 z=+3  +5.86  steady state z=-3  +100.3 z=+3   +94.4  memory lag (days) nonlinear 18, signed 82
+h=21  ELM late combination     2020  a=   8.6  lag-0 impact z=-3  +7.77 z=+3  +5.65  steady state z=-3  +104.9 z=+3   +92.8  memory lag (days) nonlinear 20, signed 89
+h=21  ELM late combination     2021  a=  10.5  lag-0 impact z=-3 +10.33 z=+3  +6.41  steady state z=-3  +110.0 z=+3   +81.4  memory lag (days) nonlinear 15, signed 157
+h=21  ELM late combination     2022  a=  10.2  lag-0 impact z=-3 +10.13 z=+3  +6.38  steady state z=-3  +107.3 z=+3   +81.4  memory lag (days) nonlinear 14, signed 245
+h=21  ELM late combination     2023  a=  10.3  lag-0 impact z=-3 +10.25 z=+3  +6.41  steady state z=-3  +111.1 z=+3   +82.7  memory lag (days) nonlinear 14, signed 154
+h=21  ELM late combination     2024  a=   9.4  lag-0 impact z=-3 +10.17 z=+3  +6.55  steady state z=-3  +110.5 z=+3   +83.2  memory lag (days) nonlinear 15, signed 176
+h=21  ELM late combination     2025  a=   9.8  lag-0 impact z=-3  +9.70 z=+3  +6.29  steady state z=-3  +109.6 z=+3   +84.5  memory lag (days) nonlinear 16, signed 155
+h=21  ELM late combination     2026  a=   9.1  lag-0 impact z=-3  +9.75 z=+3  +6.01  steady state z=-3  +111.0 z=+3   +79.6  memory lag (days) nonlinear 17, signed 210

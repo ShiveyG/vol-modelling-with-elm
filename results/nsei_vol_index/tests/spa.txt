@@ -1,0 +1,133 @@
+SPA_c p-value with each model as the benchmark (rank by mean loss); p < 0.05: some other model is significantly better. B = 2000
+
+=== nsei, vol index, all days (n = 4186) ===
+loss                            MSE          MAE
+benchmark                                       
+ELM split                 0.34 (#2)    0.34 (#2)
+ELM rank 1                0.01 (#6)    0.00 (#4)
+ELM late combination      0.00 (#7)    0.00 (#7)
+GL direct                 0.02 (#9)    0.00 (#9)
+Fall only PDV-GL          1.00 (#1)    1.00 (#1)
+RV -> vol index          0.00 (#11)   0.00 (#11)
+GL activity only          0.20 (#5)    0.01 (#6)
+GL 4-factor               0.02 (#8)   0.00 (#10)
+ARCH(1000)               0.02 (#16)   0.00 (#13)
+ARCH-TSPL                 0.31 (#4)    0.02 (#5)
+QARCH                    0.02 (#10)    0.01 (#8)
+ZHawkes                   0.35 (#3)    0.03 (#3)
+Quadratic rough Heston   0.00 (#17)   0.00 (#17)
+Threshold EWMA Heston    0.00 (#18)   0.00 (#18)
+LHAR                     0.00 (#13)   0.00 (#14)
+GJR-GARCH                0.00 (#15)   0.00 (#16)
+EGARCH                   0.00 (#12)   0.00 (#12)
+APARCH                   0.00 (#14)   0.00 (#15)
+
+=== nsei, vol index, to 2012 (n = 750) ===
+loss                            MSE          MAE
+benchmark                                       
+ELM split                 0.35 (#3)    1.00 (#1)
+ELM rank 1                0.11 (#4)    0.17 (#4)
+ELM late combination      0.01 (#7)    0.00 (#7)
+GL direct                0.01 (#10)   0.00 (#10)
+Fall only PDV-GL          1.00 (#1)    0.43 (#3)
+RV -> vol index           0.00 (#8)    0.00 (#8)
+GL activity only          0.90 (#2)    0.53 (#2)
+GL 4-factor               0.00 (#9)    0.00 (#9)
+ARCH(1000)               0.01 (#18)   0.00 (#17)
+ARCH-TSPL                 0.00 (#5)    0.00 (#5)
+QARCH                    0.01 (#12)   0.01 (#11)
+ZHawkes                   0.00 (#6)    0.00 (#6)
+Quadratic rough Heston   0.00 (#16)   0.00 (#16)
+Threshold EWMA Heston    0.00 (#17)   0.00 (#18)
+LHAR                     0.00 (#11)   0.00 (#12)
+GJR-GARCH                0.00 (#15)   0.00 (#15)
+EGARCH                   0.00 (#13)   0.00 (#13)
+APARCH                   0.00 (#14)   0.00 (#14)
+
+=== nsei, vol index, 2013 on (n = 3436) ===
+loss                            MSE          MAE
+benchmark                                       
+ELM split                 0.28 (#5)    0.14 (#2)
+ELM rank 1                0.00 (#9)    0.00 (#7)
+ELM late combination     0.00 (#10)   0.00 (#10)
+GL direct                 0.60 (#2)    0.01 (#5)
+Fall only PDV-GL          1.00 (#1)    1.00 (#1)
+RV -> vol index          0.00 (#12)   0.00 (#12)
+GL activity only          0.01 (#8)    0.00 (#8)
+GL 4-factor               0.45 (#6)    0.00 (#9)
+ARCH(1000)               0.00 (#11)   0.00 (#11)
+ARCH-TSPL                 0.35 (#7)    0.01 (#6)
+QARCH                     0.40 (#3)    0.03 (#3)
+ZHawkes                   0.52 (#4)    0.01 (#4)
+Quadratic rough Heston   0.00 (#17)   0.00 (#17)
+Threshold EWMA Heston    0.00 (#18)   0.00 (#18)
+LHAR                     0.00 (#15)   0.00 (#14)
+GJR-GARCH                0.00 (#16)   0.00 (#16)
+EGARCH                   0.00 (#13)   0.00 (#13)
+APARCH                   0.00 (#14)   0.00 (#15)
+
+=== nsei, vol index, vol index >= 30 (n = 120) ===
+loss                            MSE          MAE
+benchmark                                       
+ELM split                0.06 (#17)   0.01 (#11)
+ELM rank 1               0.06 (#16)   0.00 (#13)
+ELM late combination     0.08 (#15)   0.00 (#12)
+GL direct                 0.01 (#8)    0.00 (#9)
+Fall only PDV-GL          0.06 (#9)    0.00 (#8)
+RV -> vol index          0.00 (#14)   0.00 (#18)
+GL activity only         0.00 (#11)   0.00 (#14)
+GL 4-factor               0.02 (#6)    0.00 (#7)
+ARCH(1000)               0.00 (#18)   0.00 (#17)
+ARCH-TSPL                0.00 (#12)   0.00 (#15)
+QARCH                    0.01 (#10)   0.00 (#10)
+ZHawkes                  0.00 (#13)   0.00 (#16)
+Quadratic rough Heston    0.71 (#2)    0.31 (#4)
+Threshold EWMA Heston     0.59 (#5)    0.23 (#6)
+LHAR                      0.19 (#7)    0.23 (#5)
+GJR-GARCH                 0.30 (#4)    0.20 (#3)
+EGARCH                    1.00 (#1)    1.00 (#1)
+APARCH                    0.87 (#3)    0.66 (#2)
+
+=== nsei, vol index, vol index < 15 (n = 1561) ===
+loss                            MSE          MAE
+benchmark                                       
+ELM split                 0.01 (#3)    0.00 (#5)
+ELM rank 1                0.00 (#8)   0.00 (#10)
+ELM late combination     0.00 (#11)   0.00 (#11)
+GL direct                 0.00 (#4)    0.00 (#4)
+Fall only PDV-GL          1.00 (#1)    1.00 (#1)
+RV -> vol index          0.00 (#12)   0.00 (#13)
+GL activity only          0.00 (#7)    0.00 (#8)
+GL 4-factor               0.00 (#9)    0.00 (#9)
+ARCH(1000)               0.04 (#10)    0.06 (#3)
+ARCH-TSPL                 0.00 (#5)    0.00 (#6)
+QARCH                     0.00 (#2)    0.00 (#2)
+ZHawkes                   0.00 (#6)    0.00 (#7)
+Quadratic rough Heston   0.00 (#17)   0.00 (#17)
+Threshold EWMA Heston    0.00 (#18)   0.00 (#18)
+LHAR                     0.00 (#14)   0.00 (#14)
+GJR-GARCH                0.00 (#16)   0.00 (#16)
+EGARCH                   0.00 (#13)   0.00 (#12)
+APARCH                   0.00 (#15)   0.00 (#15)
+
+=== nsei, vol index, 2020-2022 (n = 748) ===
+loss                            MSE          MAE
+benchmark                                       
+ELM split                0.36 (#10)    0.57 (#2)
+ELM rank 1               0.16 (#11)    0.08 (#3)
+ELM late combination     0.04 (#12)    0.03 (#5)
+GL direct                 0.74 (#5)    0.26 (#8)
+Fall only PDV-GL          1.00 (#1)    1.00 (#1)
+RV -> vol index          0.21 (#15)   0.08 (#13)
+GL activity only          0.07 (#9)   0.06 (#10)
+GL 4-factor               0.82 (#3)    0.24 (#9)
+ARCH(1000)               0.05 (#16)   0.04 (#16)
+ARCH-TSPL                 0.23 (#6)    0.14 (#7)
+QARCH                     0.52 (#4)    0.33 (#4)
+ZHawkes                   0.23 (#7)    0.18 (#6)
+Quadratic rough Heston   0.02 (#17)   0.00 (#18)
+Threshold EWMA Heston    0.00 (#18)   0.00 (#17)
+LHAR                     0.33 (#14)   0.18 (#11)
+GJR-GARCH                0.23 (#13)   0.10 (#14)
+EGARCH                    0.68 (#2)   0.04 (#15)
+APARCH                    0.67 (#8)   0.14 (#12)
