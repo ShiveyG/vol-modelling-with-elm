@@ -1,0 +1,6 @@
+numpy>=1.22
+scipy>=1.8
+pandas>=1.4
+matplotlib>=3.5
+arch>=5.0          # only for the "GJR recalibrated" benchmark (realised volatility)
+threadpoolctl>=3.0 # optional: one BLAS thread per worker process
