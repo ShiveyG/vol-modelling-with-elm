@@ -1,0 +1,8 @@
+name,label,csv,min_years,vol_first_test
+sp500,S&P 500 / VIX,spx_vix.csv,21,2010
+dow,Dow Jones / VXD,dow_jones.csv,16,2010
+nasdaq100,Nasdaq-100 / VXN,nasdaq100.csv,20,2010
+dax,DAX / VDAX,dax.csv,20,2010
+sx5e,Euro Stoxx 50 / VSTOXX,sx5e.csv,19,2010
+nky,Nikkei 225 / Nikkei VI,nky.csv,15,2010
+nsei,Nifty 50 / India VIX,nifty50.csv,14,2010
