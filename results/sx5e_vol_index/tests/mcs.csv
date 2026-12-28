@@ -1,0 +1,217 @@
+index,h,days,n,loss,model,rank,p_MCS_R,p_MCS_max
+sx5e,0,all days,4298,MSE,ELM split,4,0.3975,0.8985
+sx5e,0,all days,4298,MSE,ELM rank 1,5,0.3975,0.648
+sx5e,0,all days,4298,MSE,ELM late combination,6,0.3975,0.648
+sx5e,0,all days,4298,MSE,GL direct,3,0.3975,0.8985
+sx5e,0,all days,4298,MSE,Fall only PDV-GL,1,1.0,1.0
+sx5e,0,all days,4298,MSE,RV -> vol index,15,0.0,0.001
+sx5e,0,all days,4298,MSE,GL activity only,12,0.0,0.001
+sx5e,0,all days,4298,MSE,GL 4-factor,2,0.3975,0.8985
+sx5e,0,all days,4298,MSE,ARCH(1000),13,0.0,0.001
+sx5e,0,all days,4298,MSE,ARCH-TSPL,11,0.0,0.001
+sx5e,0,all days,4298,MSE,QARCH,7,0.022,0.214
+sx5e,0,all days,4298,MSE,ZHawkes,9,0.0,0.001
+sx5e,0,all days,4298,MSE,Quadratic rough Heston,17,0.0,0.001
+sx5e,0,all days,4298,MSE,Threshold EWMA Heston,18,0.0,0.0005
+sx5e,0,all days,4298,MSE,LHAR,14,0.0,0.001
+sx5e,0,all days,4298,MSE,GJR-GARCH,16,0.0005,0.001
+sx5e,0,all days,4298,MSE,EGARCH,10,0.0,0.001
+sx5e,0,all days,4298,MSE,APARCH,8,0.0005,0.001
+sx5e,0,all days,4298,MAE,ELM split,4,0.4025,0.552
+sx5e,0,all days,4298,MAE,ELM rank 1,6,0.008,0.1865
+sx5e,0,all days,4298,MAE,ELM late combination,7,0.054,0.2285
+sx5e,0,all days,4298,MAE,GL direct,3,0.416,0.552
+sx5e,0,all days,4298,MAE,Fall only PDV-GL,1,1.0,1.0
+sx5e,0,all days,4298,MAE,RV -> vol index,15,0.0,0.0
+sx5e,0,all days,4298,MAE,GL activity only,10,0.0,0.0
+sx5e,0,all days,4298,MAE,GL 4-factor,2,0.416,0.552
+sx5e,0,all days,4298,MAE,ARCH(1000),11,0.0,0.0
+sx5e,0,all days,4298,MAE,ARCH-TSPL,8,0.0,0.0
+sx5e,0,all days,4298,MAE,QARCH,5,0.008,0.2285
+sx5e,0,all days,4298,MAE,ZHawkes,9,0.0,0.0
+sx5e,0,all days,4298,MAE,Quadratic rough Heston,17,0.0,0.0
+sx5e,0,all days,4298,MAE,Threshold EWMA Heston,18,0.0,0.0
+sx5e,0,all days,4298,MAE,LHAR,14,0.0,0.0
+sx5e,0,all days,4298,MAE,GJR-GARCH,16,0.0,0.0
+sx5e,0,all days,4298,MAE,EGARCH,13,0.0,0.0
+sx5e,0,all days,4298,MAE,APARCH,12,0.0,0.0
+sx5e,0,to 2012,767,MSE,ELM split,7,0.242,0.561
+sx5e,0,to 2012,767,MSE,ELM rank 1,5,0.0155,0.6915
+sx5e,0,to 2012,767,MSE,ELM late combination,2,0.8675,0.8675
+sx5e,0,to 2012,767,MSE,GL direct,3,0.598,0.714
+sx5e,0,to 2012,767,MSE,Fall only PDV-GL,1,1.0,1.0
+sx5e,0,to 2012,767,MSE,RV -> vol index,15,0.0,0.0035
+sx5e,0,to 2012,767,MSE,GL activity only,14,0.0005,0.131
+sx5e,0,to 2012,767,MSE,GL 4-factor,4,0.565,0.6915
+sx5e,0,to 2012,767,MSE,ARCH(1000),16,0.0,0.0015
+sx5e,0,to 2012,767,MSE,ARCH-TSPL,13,0.0005,0.1635
+sx5e,0,to 2012,767,MSE,QARCH,6,0.565,0.65
+sx5e,0,to 2012,767,MSE,ZHawkes,10,0.022,0.1815
+sx5e,0,to 2012,767,MSE,Quadratic rough Heston,17,0.242,0.1815
+sx5e,0,to 2012,767,MSE,Threshold EWMA Heston,18,0.2285,0.1635
+sx5e,0,to 2012,767,MSE,LHAR,11,0.0235,0.1815
+sx5e,0,to 2012,767,MSE,GJR-GARCH,12,0.0075,0.1635
+sx5e,0,to 2012,767,MSE,EGARCH,8,0.253,0.3815
+sx5e,0,to 2012,767,MSE,APARCH,9,0.284,0.396
+sx5e,0,to 2012,767,MAE,ELM split,7,0.1235,0.2505
+sx5e,0,to 2012,767,MAE,ELM rank 1,6,0.0045,0.6255
+sx5e,0,to 2012,767,MAE,ELM late combination,3,0.8785,0.967
+sx5e,0,to 2012,767,MAE,GL direct,2,0.8785,0.967
+sx5e,0,to 2012,767,MAE,Fall only PDV-GL,1,1.0,1.0
+sx5e,0,to 2012,767,MAE,RV -> vol index,15,0.0,0.0015
+sx5e,0,to 2012,767,MAE,GL activity only,14,0.0,0.085
+sx5e,0,to 2012,767,MAE,GL 4-factor,5,0.8475,0.9505
+sx5e,0,to 2012,767,MAE,ARCH(1000),16,0.0,0.0005
+sx5e,0,to 2012,767,MAE,ARCH-TSPL,13,0.0,0.1395
+sx5e,0,to 2012,767,MAE,QARCH,4,0.8785,0.967
+sx5e,0,to 2012,767,MAE,ZHawkes,10,0.022,0.1405
+sx5e,0,to 2012,767,MAE,Quadratic rough Heston,17,0.123,0.1405
+sx5e,0,to 2012,767,MAE,Threshold EWMA Heston,18,0.123,0.1405
+sx5e,0,to 2012,767,MAE,LHAR,12,0.009,0.1405
+sx5e,0,to 2012,767,MAE,GJR-GARCH,11,0.022,0.1405
+sx5e,0,to 2012,767,MAE,EGARCH,9,0.1235,0.1595
+sx5e,0,to 2012,767,MAE,APARCH,8,0.212,0.2505
+sx5e,0,2013 on,3531,MSE,ELM split,3,0.609,0.916
+sx5e,0,2013 on,3531,MSE,ELM rank 1,5,0.0345,0.6445
+sx5e,0,2013 on,3531,MSE,ELM late combination,6,0.0345,0.487
+sx5e,0,2013 on,3531,MSE,GL direct,4,0.392,0.81
+sx5e,0,2013 on,3531,MSE,Fall only PDV-GL,1,1.0,1.0
+sx5e,0,2013 on,3531,MSE,RV -> vol index,15,0.0,0.002
+sx5e,0,2013 on,3531,MSE,GL activity only,12,0.0,0.007
+sx5e,0,2013 on,3531,MSE,GL 4-factor,2,0.5175,0.916
+sx5e,0,2013 on,3531,MSE,ARCH(1000),11,0.0,0.007
+sx5e,0,2013 on,3531,MSE,ARCH-TSPL,10,0.0,0.007
+sx5e,0,2013 on,3531,MSE,QARCH,7,0.0445,0.2355
+sx5e,0,2013 on,3531,MSE,ZHawkes,9,0.0,0.007
+sx5e,0,2013 on,3531,MSE,Quadratic rough Heston,17,0.0,0.0005
+sx5e,0,2013 on,3531,MSE,Threshold EWMA Heston,18,0.0,0.0005
+sx5e,0,2013 on,3531,MSE,LHAR,14,0.0,0.002
+sx5e,0,2013 on,3531,MSE,GJR-GARCH,16,0.0025,0.007
+sx5e,0,2013 on,3531,MSE,EGARCH,13,0.0,0.007
+sx5e,0,2013 on,3531,MSE,APARCH,8,0.0015,0.007
+sx5e,0,2013 on,3531,MAE,ELM split,4,0.6865,0.8875
+sx5e,0,2013 on,3531,MAE,ELM rank 1,6,0.0,0.115
+sx5e,0,2013 on,3531,MAE,ELM late combination,7,0.0,0.115
+sx5e,0,2013 on,3531,MAE,GL direct,3,0.6395,0.8875
+sx5e,0,2013 on,3531,MAE,Fall only PDV-GL,1,1.0,1.0
+sx5e,0,2013 on,3531,MAE,RV -> vol index,14,0.0,0.0
+sx5e,0,2013 on,3531,MAE,GL activity only,9,0.0,0.0
+sx5e,0,2013 on,3531,MAE,GL 4-factor,2,0.6865,0.8875
+sx5e,0,2013 on,3531,MAE,ARCH(1000),10,0.0,0.0
+sx5e,0,2013 on,3531,MAE,ARCH-TSPL,8,0.0,0.0
+sx5e,0,2013 on,3531,MAE,QARCH,5,0.011,0.115
+sx5e,0,2013 on,3531,MAE,ZHawkes,11,0.0,0.0
+sx5e,0,2013 on,3531,MAE,Quadratic rough Heston,17,0.0,0.0
+sx5e,0,2013 on,3531,MAE,Threshold EWMA Heston,18,0.0,0.0
+sx5e,0,2013 on,3531,MAE,LHAR,15,0.0,0.0
+sx5e,0,2013 on,3531,MAE,GJR-GARCH,16,0.0,0.0
+sx5e,0,2013 on,3531,MAE,EGARCH,13,0.0,0.0
+sx5e,0,2013 on,3531,MAE,APARCH,12,0.0,0.0
+sx5e,0,vol index >= 30,433,MSE,ELM split,9,0.37,0.3955
+sx5e,0,vol index >= 30,433,MSE,ELM rank 1,7,0.37,0.449
+sx5e,0,vol index >= 30,433,MSE,ELM late combination,10,0.37,0.449
+sx5e,0,vol index >= 30,433,MSE,GL direct,5,0.37,0.449
+sx5e,0,vol index >= 30,433,MSE,Fall only PDV-GL,3,0.37,0.4615
+sx5e,0,vol index >= 30,433,MSE,RV -> vol index,15,0.0,0.0065
+sx5e,0,vol index >= 30,433,MSE,GL activity only,12,0.0,0.0065
+sx5e,0,vol index >= 30,433,MSE,GL 4-factor,4,0.37,0.4615
+sx5e,0,vol index >= 30,433,MSE,ARCH(1000),16,0.0,0.0065
+sx5e,0,vol index >= 30,433,MSE,ARCH-TSPL,14,0.0,0.0065
+sx5e,0,vol index >= 30,433,MSE,QARCH,6,0.0725,0.3685
+sx5e,0,vol index >= 30,433,MSE,ZHawkes,11,0.05,0.235
+sx5e,0,vol index >= 30,433,MSE,Quadratic rough Heston,17,0.0015,0.0005
+sx5e,0,vol index >= 30,433,MSE,Threshold EWMA Heston,18,0.004,0.0065
+sx5e,0,vol index >= 30,433,MSE,LHAR,8,0.259,0.449
+sx5e,0,vol index >= 30,433,MSE,GJR-GARCH,13,0.2065,0.204
+sx5e,0,vol index >= 30,433,MSE,EGARCH,1,1.0,1.0
+sx5e,0,vol index >= 30,433,MSE,APARCH,2,0.37,0.4615
+sx5e,0,vol index >= 30,433,MAE,ELM split,10,0.1555,0.3215
+sx5e,0,vol index >= 30,433,MAE,ELM rank 1,7,0.1555,0.4095
+sx5e,0,vol index >= 30,433,MAE,ELM late combination,9,0.184,0.454
+sx5e,0,vol index >= 30,433,MAE,GL direct,5,0.4335,0.4875
+sx5e,0,vol index >= 30,433,MAE,Fall only PDV-GL,3,0.4335,0.5625
+sx5e,0,vol index >= 30,433,MAE,RV -> vol index,15,0.0,0.0
+sx5e,0,vol index >= 30,433,MAE,GL activity only,13,0.0,0.0
+sx5e,0,vol index >= 30,433,MAE,GL 4-factor,4,0.4335,0.5625
+sx5e,0,vol index >= 30,433,MAE,ARCH(1000),16,0.0,0.0
+sx5e,0,vol index >= 30,433,MAE,ARCH-TSPL,14,0.0,0.0
+sx5e,0,vol index >= 30,433,MAE,QARCH,6,0.199,0.454
+sx5e,0,vol index >= 30,433,MAE,ZHawkes,11,0.055,0.1295
+sx5e,0,vol index >= 30,433,MAE,Quadratic rough Heston,18,0.0,0.0
+sx5e,0,vol index >= 30,433,MAE,Threshold EWMA Heston,17,0.0015,0.0
+sx5e,0,vol index >= 30,433,MAE,LHAR,8,0.149,0.454
+sx5e,0,vol index >= 30,433,MAE,GJR-GARCH,12,0.042,0.102
+sx5e,0,vol index >= 30,433,MAE,EGARCH,1,1.0,1.0
+sx5e,0,vol index >= 30,433,MAE,APARCH,2,0.0725,0.5625
+sx5e,0,vol index < 15,642,MSE,ELM split,8,0.0,0.0015
+sx5e,0,vol index < 15,642,MSE,ELM rank 1,10,0.0,0.0
+sx5e,0,vol index < 15,642,MSE,ELM late combination,11,0.0,0.0
+sx5e,0,vol index < 15,642,MSE,GL direct,1,1.0,1.0
+sx5e,0,vol index < 15,642,MSE,Fall only PDV-GL,2,0.447,0.65
+sx5e,0,vol index < 15,642,MSE,RV -> vol index,12,0.0,0.0
+sx5e,0,vol index < 15,642,MSE,GL activity only,6,0.0005,0.021
+sx5e,0,vol index < 15,642,MSE,GL 4-factor,3,0.2605,0.65
+sx5e,0,vol index < 15,642,MSE,ARCH(1000),5,0.0,0.021
+sx5e,0,vol index < 15,642,MSE,ARCH-TSPL,7,0.0,0.021
+sx5e,0,vol index < 15,642,MSE,QARCH,4,0.0185,0.021
+sx5e,0,vol index < 15,642,MSE,ZHawkes,9,0.002,0.021
+sx5e,0,vol index < 15,642,MSE,Quadratic rough Heston,17,0.0,0.0
+sx5e,0,vol index < 15,642,MSE,Threshold EWMA Heston,18,0.0,0.0
+sx5e,0,vol index < 15,642,MSE,LHAR,15,0.0,0.0
+sx5e,0,vol index < 15,642,MSE,GJR-GARCH,16,0.0,0.0
+sx5e,0,vol index < 15,642,MSE,EGARCH,13,0.0,0.0
+sx5e,0,vol index < 15,642,MSE,APARCH,14,0.0,0.0
+sx5e,0,vol index < 15,642,MAE,ELM split,9,0.0,0.0
+sx5e,0,vol index < 15,642,MAE,ELM rank 1,10,0.0,0.0
+sx5e,0,vol index < 15,642,MAE,ELM late combination,12,0.0,0.0
+sx5e,0,vol index < 15,642,MAE,GL direct,2,0.738,0.738
+sx5e,0,vol index < 15,642,MAE,Fall only PDV-GL,1,1.0,1.0
+sx5e,0,vol index < 15,642,MAE,RV -> vol index,13,0.0,0.0
+sx5e,0,vol index < 15,642,MAE,GL activity only,6,0.0015,0.0335
+sx5e,0,vol index < 15,642,MAE,GL 4-factor,3,0.353,0.428
+sx5e,0,vol index < 15,642,MAE,ARCH(1000),5,0.001,0.0335
+sx5e,0,vol index < 15,642,MAE,ARCH-TSPL,7,0.0,0.012
+sx5e,0,vol index < 15,642,MAE,QARCH,4,0.0055,0.0335
+sx5e,0,vol index < 15,642,MAE,ZHawkes,8,0.0055,0.0335
+sx5e,0,vol index < 15,642,MAE,Quadratic rough Heston,17,0.0,0.0
+sx5e,0,vol index < 15,642,MAE,Threshold EWMA Heston,18,0.0,0.0
+sx5e,0,vol index < 15,642,MAE,LHAR,15,0.0,0.0
+sx5e,0,vol index < 15,642,MAE,GJR-GARCH,16,0.0,0.0
+sx5e,0,vol index < 15,642,MAE,EGARCH,11,0.0,0.0
+sx5e,0,vol index < 15,642,MAE,APARCH,14,0.0,0.0
+sx5e,0,2020-2022,768,MSE,ELM split,5,0.888,0.884
+sx5e,0,2020-2022,768,MSE,ELM rank 1,6,0.888,0.884
+sx5e,0,2020-2022,768,MSE,ELM late combination,9,0.295,0.7455
+sx5e,0,2020-2022,768,MSE,GL direct,3,0.888,0.884
+sx5e,0,2020-2022,768,MSE,Fall only PDV-GL,2,0.888,0.884
+sx5e,0,2020-2022,768,MSE,RV -> vol index,16,0.0615,0.167
+sx5e,0,2020-2022,768,MSE,GL activity only,12,0.036,0.167
+sx5e,0,2020-2022,768,MSE,GL 4-factor,1,1.0,1.0
+sx5e,0,2020-2022,768,MSE,ARCH(1000),14,0.0045,0.167
+sx5e,0,2020-2022,768,MSE,ARCH-TSPL,13,0.0275,0.167
+sx5e,0,2020-2022,768,MSE,QARCH,8,0.2065,0.6485
+sx5e,0,2020-2022,768,MSE,ZHawkes,11,0.0045,0.23
+sx5e,0,2020-2022,768,MSE,Quadratic rough Heston,18,0.026,0.035
+sx5e,0,2020-2022,768,MSE,Threshold EWMA Heston,17,0.1075,0.167
+sx5e,0,2020-2022,768,MSE,LHAR,10,0.2015,0.23
+sx5e,0,2020-2022,768,MSE,GJR-GARCH,15,0.0635,0.23
+sx5e,0,2020-2022,768,MSE,EGARCH,4,0.888,0.884
+sx5e,0,2020-2022,768,MSE,APARCH,7,0.521,0.7455
+sx5e,0,2020-2022,768,MAE,ELM split,1,1.0,1.0
+sx5e,0,2020-2022,768,MAE,ELM rank 1,2,0.46,0.921
+sx5e,0,2020-2022,768,MAE,ELM late combination,6,0.089,0.889
+sx5e,0,2020-2022,768,MAE,GL direct,5,0.9235,0.917
+sx5e,0,2020-2022,768,MAE,Fall only PDV-GL,4,0.9235,0.921
+sx5e,0,2020-2022,768,MAE,RV -> vol index,16,0.0085,0.0925
+sx5e,0,2020-2022,768,MAE,GL activity only,10,0.0085,0.0925
+sx5e,0,2020-2022,768,MAE,GL 4-factor,3,0.9235,0.921
+sx5e,0,2020-2022,768,MAE,ARCH(1000),14,0.0,0.0635
+sx5e,0,2020-2022,768,MAE,ARCH-TSPL,13,0.0085,0.0925
+sx5e,0,2020-2022,768,MAE,QARCH,7,0.07,0.215
+sx5e,0,2020-2022,768,MAE,ZHawkes,12,0.0015,0.0925
+sx5e,0,2020-2022,768,MAE,Quadratic rough Heston,18,0.001,0.0025
+sx5e,0,2020-2022,768,MAE,Threshold EWMA Heston,17,0.021,0.0925
+sx5e,0,2020-2022,768,MAE,LHAR,11,0.0085,0.0925
+sx5e,0,2020-2022,768,MAE,GJR-GARCH,15,0.0015,0.0925
+sx5e,0,2020-2022,768,MAE,EGARCH,8,0.228,0.215
+sx5e,0,2020-2022,768,MAE,APARCH,9,0.089,0.0925
